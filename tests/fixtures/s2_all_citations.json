@@ -1,0 +1,1300 @@
+{
+  "CorpusID:249192183": {
+    "offset": 0,
+    "data": [
+      {
+        "citingPaper": {
+          "paperId": "add6874a977cae18691fc7c047e8b4be45794aab",
+          "externalIds": {
+            "ArXiv": "2603.18781",
+            "CorpusId": 286673679
+          },
+          "title": "SRRM: Improving Recursive Transport Surrogates in the Small-Discrepancy Regime",
+          "venue": "",
+          "year": 2026,
+          "authors": [
+            {
+              "authorId": "2368555532",
+              "name": "Yufei Zhang"
+            },
+            {
+              "authorId": "2301872810",
+              "name": "Tao Wang"
+            },
+            {
+              "authorId": "2362513091",
+              "name": "Jingyi Zhang"
+            }
+          ],
+          "openAccessPdf": {
+            "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.18781, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+          },
+          "abstract": "Recursive partitioning methods provide computationally efficient surrogates for the Wasserstein distance, yet their statistical behavior and their resolution in the small-discrepancy regime remain insufficiently understood. We study Recursive Rank Matching (RRM) as a representative instance of this class under a population-anchored reference. In this setting, we establish consistency and an explicit convergence rate for the anchored empirical RRM under the quadratic cost. We then identify a dominant mismatch mechanism responsible for the loss of resolution in the small-discrepancy regime. Based on this analysis, we introduce Selective Recursive Rank Matching (SRRM), which suppresses the resulting dominant mismatches and yields a higher-fidelity practical surrogate for the Wasserstein distance at moderate additional computational cost."
+        }
+      },
+      {
+        "citingPaper": {
+          "paperId": "2ab51263261fa72af9c6ceb0cb26501ad2d9b8e9",
+          "externalIds": {
+            "DBLP": "journals/eaai/TangDLYX25",
+            "DOI": "10.1016/j.engappai.2025.112519",
+            "CorpusId": 281761853
+          },
+          "title": "An undersampling method for software defect prediction based on Hilbert curve mapping distance",
+          "venue": "Engineering applications of artificial intelligence",
+          "year": 2025,
+          "authors": [
+            {
+              "authorId": "2265436545",
+              "name": "Yu Tang"
+            },
+            {
+              "authorId": "2200023105",
+              "name": "Ye Du"
+            },
+            {
+              "authorId": "2336593513",
+              "name": "Ang Li"
+            },
+            {
+              "authorId": "2336859703",
+              "name": "Ming-song Yang"
+            },
+            {
+              "authorId": "2333208917",
+              "name": "Yan Xia"
+            }
+          ],
+          "openAccessPdf": {
+            "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.engappai.2025.112519?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.engappai.2025.112519, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+          },
+          "abstract": null
+        }
+      },
+      {
+        "citingPaper": {
+          "paperId": "5b7c9f4a8aafdadd4212bb48d9c216f94feea71e",
+          "externalIds": {
+            "DBLP": "journals/sac/KangOLM25",
+            "DOI": "10.1007/s11222-025-10743-2",
+            "CorpusId": 281846267
+          },
+          "title": "Hausdorff correlation for interval-valued random objects",
+          "venue": "Statistics and computing",
+          "year": 2025,
+          "authors": [
+            {
+              "authorId": "2275183874",
+              "name": "Xinlai Kang"
+            },
+            {
+              "authorId": "2381264302",
+              "name": "Xiaxue Ouyang"
+            },
+            {
+              "authorId": "2386566782",
+              "name": "Haoxian Liang"
+            },
+            {
+              "authorId": "2275158641",
+              "name": "Cheng Meng"
+            }
+          ],
+          "openAccessPdf": {
+            "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s11222-025-10743-2?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s11222-025-10743-2, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+          },
+          "abstract": null
+        }
+      },
+      {
+        "citingPaper": {
+          "paperId": "d19ab85571b6b10b535c3079a4a85b7beb3fb91e",
+          "externalIds": {
+            "DBLP": "journals/kbs/ShenZ25",
+            "DOI": "10.1016/j.knosys.2025.113696",
+            "CorpusId": 278833687
+          },
+          "title": "A novel Internet of Medical Things framework for absorbing bioresorbable vascular scaffold towards healthcare monitoring based on improving YOLO paradigms",
+          "venue": "Knowledge-Based Systems",
+          "year": 2025,
+          "authors": [
+            {
+              "authorId": "2364705216",
+              "name": "Wangyu Shen"
+            },
+            {
+              "authorId": "2118882823",
+              "name": "Wen Zhou"
+            }
+          ],
+          "openAccessPdf": {
+            "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.knosys.2025.113696?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.knosys.2025.113696, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+          },
+          "abstract": null
+        }
+      },
+      {
+        "citingPaper": {
+          "paperId": "318ebef0b0d1632b665ad52633dab123cb6f8656",
+          "externalIds": {
+            "DBLP": "journals/corr/abs-2505-06835",
+            "ArXiv": "2505.06835",
+            "DOI": "10.48550/arXiv.2505.06835",
+            "CorpusId": 278501804
+          },
+          "title": "Streaming Sliced Optimal Transport",
+          "venue": "arXiv.org",
+          "year": 2025,
+          "authors": [
+            {
+              "authorId": "145546032",
+              "name": "Khai Nguyen"
+            }
+          ],
+          "openAccessPdf": {
+            "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2505.06835, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+          },
+          "abstract": "Sliced optimal transport (SOT), or sliced Wasserstein (SW) distance, is widely recognized for its statistical and computational scalability. In this work, we further enhance computational scalability by proposing the first method for estimating SW from sample streams, called \\emph{streaming sliced Wasserstein} (Stream-SW). To define Stream-SW, we first introduce a streaming estimator of the one-dimensional Wasserstein distance (1DW). Since the 1DW has a closed-form expression, given by the absolute difference between the quantile functions of the compared distributions, we leverage quantile approximation techniques for sample streams to define a streaming 1DW estimator. By applying the streaming 1DW to all projections, we obtain Stream-SW. The key advantage of Stream-SW is its low memory complexity while providing theoretical guarantees on the approximation error. We demonstrate that Stream-SW achieves a more accurate approximation of SW than random subsampling, with lower memory consumption, when comparing Gaussian distributions and mixtures of Gaussians from streaming samples. Additionally, we conduct experiments on point cloud classification, point cloud gradient flows, and streaming change point detection to further highlight the favorable performance of the proposed Stream-SW"
+        }
+      },
+      {
+        "citingPaper": {
+          "paperId": "e60f592290c0dd346d378d729903c4d4c65a3131",
+          "externalIds": {
+            "DBLP": "journals/tnn/LiMXZ25",
+            "DOI": "10.1109/TNNLS.2025.3551275",
+            "CorpusId": 278172157,
+            "PubMed": "40261773"
+          },
+          "title": "Efficient Variants of Wasserstein Distance in Hyperbolic Space via Space-Filling Curve Projection",
+          "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+          "year": 2025,
+          "authors": [
+            {
+              "authorId": "2149201574",
+              "name": "Tao Li"
+            },
+            {
+              "authorId": "2275158641",
+              "name": "Cheng Meng"
+            },
+            {
+              "authorId": "2373706001",
+              "name": "Hongteng Xu"
+            },
+            {
+              "authorId": "2297301222",
+              "name": "Jun-Juan Zhu"
+            }
+          ],
+          "openAccessPdf": {
+            "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TNNLS.2025.3551275?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TNNLS.2025.3551275, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+          },
+          "abstract": "Hyperbolic spaces have been considered pervasively for embedding hierarchically structured data in the recent decade. However, there is a lack of studies focusing on efficient distance metrics for comparing probability distributions in hyperbolic spaces. To bridge the gap, we propose a novel metric called the hyperbolic space-filling curve projection Wasserstein (SFW) distance. The idea is to first project two probability distributions onto a space-filling curve to obtain a closed-form coupling between them and then calculate the transport distance between these two distributions in the hyperbolic space accordingly. Theoretically, we show the SFW distance is a proper metric and is well-defined for probability measures with bounded supports. Statistical convergence rates for the proposed estimator are provided as well. Moreover, we propose two variants of the SFW distance based on geodesic and horospherical projections, respectively, to combat the curse-of-dimensionality. Empirical results on synthetic and real-world data indicate that the SFW distance can effectively serve as a surrogate of the popular Wasserstein distance with low complexity."
+        }
+      },
+      {
+        "citingPaper": {
+          "paperId": "13306fa242944f6a8b71e8a6794f7538d47888c1",
+          "externalIds": {
+            "DBLP": "journals/cn/BaoXWXD25",
+            "DOI": "10.1016/j.comnet.2025.111279",
+            "CorpusId": 277832808
+          },
+          "title": "PDMA: Efficient and privacy-preserving dynamic task assignment with multi-attribute search in crowdsourcing",
+          "venue": "Comput. Networks",
+          "year": 2025,
+          "authors": [
+            {
+              "authorId": "2196723330",
+              "name": "Haiyong Bao"
+            },
+            {
+              "authorId": "2053426673",
+              "name": "R. Xie"
+            },
+            {
+              "authorId": "2302524820",
+              "name": "Zhehong Wang"
+            },
+            {
+              "authorId": "2354739396",
+              "name": "Lu Xing"
+            },
+            {
+              "authorId": "2327296187",
+              "name": "Hong-Ning Dai"
+            }
+          ],
+          "openAccessPdf": {
+            "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.comnet.2025.111279?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.comnet.2025.111279, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+          },
+          "abstract": null
+        }
+      },
+      {
+        "citingPaper": {
+          "paperId": "d64d9734129c5fed7e318d62fa7a5da1af34e8c7",
+          "externalIds": {
+            "ArXiv": "2501.18901",
+            "DBLP": "conf/icml/NguyenNPH25",
+            "DOI": "10.48550/arXiv.2501.18901",
+            "CorpusId": 276079587
+          },
+          "title": "Lightspeed Geometric Dataset Distance via Sliced Optimal Transport",
+          "venue": "International Conference on Machine Learning",
+          "year": 2025,
+          "authors": [
+            {
+              "authorId": "145546032",
+              "name": "Khai Nguyen"
+            },
+            {
+              "authorId": "2301167105",
+              "name": "Hai Nguyen"
+            },
+            {
+              "authorId": "2344245137",
+              "name": "T. Pham"
+            },
+            {
+              "authorId": "2290012084",
+              "name": "Nhat Ho"
+            }
+          ],
+          "openAccessPdf": {
+            "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2501.18901, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+          },
+          "abstract": "We introduce sliced optimal transport dataset distance (s-OTDD), a model-agnostic, embedding-agnostic approach for dataset comparison that requires no training, is robust to variations in the number of classes, and can handle disjoint label sets. The core innovation is Moment Transform Projection (MTP), which maps a label, represented as a distribution over features, to a real number. Using MTP, we derive a data point projection that transforms datasets into one-dimensional distributions. The s-OTDD is defined as the expected Wasserstein distance between the projected distributions, with respect to random projection parameters. Leveraging the closed form solution of one-dimensional optimal transport, s-OTDD achieves (near-)linear computational complexity in the number of data points and feature dimensions and is independent of the number of classes. With its geometrically meaningful projection, s-OTDD strongly correlates with the optimal transport dataset distance while being more efficient than existing dataset discrepancy measures. Moreover, it correlates well with the performance gap in transfer learning and classification accuracy in data augmentation."
+        }
+      },
+      {
+        "citingPaper": {
+          "paperId": "bb4557192475a5c9292e88ab8862a155b121ea28",
+          "externalIds": {
+            "PubMedCentral": "11077705",
+            "DOI": "10.34133/plantphenomics.0179",
+            "CorpusId": 268947166,
+            "PubMed": "38721548"
+          },
+          "title": "AppleQSM: Geometry-Based 3D Characterization of Apple Tree Architecture in Orchards",
+          "venue": "Plant Phenomics",
+          "year": 2024,
+          "authors": [
+            {
+              "authorId": "2295172901",
+              "name": "Tian Qiu"
+            },
+            {
+              "authorId": "2306004320",
+              "name": "Tao Wang"
+            },
+            {
+              "authorId": "2320781370",
+              "name": "Tao Han"
+            },
+            {
+              "authorId": "2226628949",
+              "name": "Kaspar Kuehn"
+            },
+            {
+              "authorId": "2253249895",
+              "name": "Lailiang Cheng"
+            },
+            {
+              "authorId": "2340279365",
+              "name": "Cheng Meng"
+            },
+            {
+              "authorId": "2295291001",
+              "name": "Xiangtao Xu"
+            },
+            {
+              "authorId": "2295476200",
+              "name": "Kenong Xu"
+            },
+            {
+              "authorId": "2155521329",
+              "name": "Jiang Yu"
+            }
+          ],
+          "openAccessPdf": {
+            "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC11077705, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+          },
+          "abstract": "The architecture of apple trees plays a pivotal role in shaping their growth and fruit-bearing potential, forming the foundation for precision apple management. Traditionally, 2D imaging technologies were employed to delineate the architectural traits of apple trees, but their accuracy was hampered by occlusion and perspective ambiguities. This study aimed to surmount these constraints by devising a 3D geometry-based processing pipeline for apple tree structure segmentation and architectural trait characterization, utilizing point clouds collected by a terrestrial laser scanner (TLS). The pipeline consisted of four modules: (a) data preprocessing module, (b) tree instance segmentation module, (c) tree structure segmentation module, and (d) architectural trait extraction module. The developed pipeline was used to analyze 84 trees of two representative apple cultivars, characterizing architectural traits such as tree height, trunk diameter, branch count, branch diameter, and branch angle. Experimental results indicated that the established pipeline attained an R2 of 0.92 and 0.83, and a mean absolute error (MAE) of 6.1 cm and 4.71 mm for tree height and trunk diameter at the tree level, respectively. Additionally, at the branch level, it achieved an R2 of 0.77 and 0.69, and a MAE of 6.86 mm and 7.48\u00b0 for branch diameter and angle, respectively. The accurate measurement of these architectural traits can enable precision management in high-density apple orchards and bolster phenotyping endeavors in breeding programs. Moreover, bottlenecks of 3D tree characterization in general were comprehensively analyzed to reveal future development."
+        }
+      },
+      {
+        "citingPaper": {
+          "paperId": "5306ba33d3ac5838d2b84b1d53bede563c474398",
+          "externalIds": {
+            "DBLP": "journals/corr/abs-2309-11713",
+            "ArXiv": "2309.11713",
+            "DOI": "10.48550/arXiv.2309.11713",
+            "CorpusId": 262084253
+          },
+          "title": "Quasi-Monte Carlo for 3D Sliced Wasserstein",
+          "venue": "International Conference on Learning Representations",
+          "year": 2023,
+          "authors": [
+            {
+              "authorId": "145546032",
+              "name": "Khai Nguyen"
+            },
+            {
+              "authorId": "2243337322",
+              "name": "Nicola Bariletto"
+            },
+            {
+              "authorId": "3526349",
+              "name": "Nhat Ho"
+            }
+          ],
+          "openAccessPdf": {
+            "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2309.11713, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+          },
+          "abstract": "Monte Carlo (MC) integration has been employed as the standard approximation method for the Sliced Wasserstein (SW) distance, whose analytical expression involves an intractable expectation. However, MC integration is not optimal in terms of absolute approximation error. To provide a better class of empirical SW, we propose quasi-sliced Wasserstein (QSW) approximations that rely on Quasi-Monte Carlo (QMC) methods. For a comprehensive investigation of QMC for SW, we focus on the 3D setting, specifically computing the SW between probability measures in three dimensions. In greater detail, we empirically evaluate various methods to construct QMC point sets on the 3D unit-hypersphere, including the Gaussian-based and equal area mappings, generalized spiral points, and optimizing discrepancy energies. Furthermore, to obtain an unbiased estimator for stochastic optimization, we extend QSW to Randomized Quasi-Sliced Wasserstein (RQSW) by introducing randomness in the discussed point sets. Theoretically, we prove the asymptotic convergence of QSW and the unbiasedness of RQSW. Finally, we conduct experiments on various 3D tasks, such as point-cloud comparison, point-cloud interpolation, image style transfer, and training deep point-cloud autoencoders, to demonstrate the favorable performance of the proposed QSW and RQSW variants."
+        }
+      },
+      {
+        "citingPaper": {
+          "paperId": "c4a4bb8eafa175b379fd554a47307163b0bc3b27",
+          "externalIds": {
+            "ArXiv": "2306.06581",
+            "DBLP": "journals/jmlr/LiYLM23",
+            "DOI": "10.48550/arXiv.2306.06581",
+            "CorpusId": 259138798
+          },
+          "title": "Importance Sparsification for Sinkhorn Algorithm",
+          "venue": "Journal of machine learning research",
+          "year": 2023,
+          "authors": [
+            {
+              "authorId": "2357699280",
+              "name": "Mengyun Li"
+            },
+            {
+              "authorId": "1491885364",
+              "name": "Jun Yu"
+            },
+            {
+              "authorId": "2149201574",
+              "name": "Tao Li"
+            },
+            {
+              "authorId": "2092655069",
+              "name": "Cheng Meng"
+            }
+          ],
+          "openAccessPdf": {
+            "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2306.06581, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+          },
+          "abstract": "Sinkhorn algorithm has been used pervasively to approximate the solution to optimal transport (OT) and unbalanced optimal transport (UOT) problems. However, its practical application is limited due to the high computational complexity. To alleviate the computational burden, we propose a novel importance sparsification method, called Spar-Sink, to efficiently approximate entropy-regularized OT and UOT solutions. Specifically, our method employs natural upper bounds for unknown optimal transport plans to establish effective sampling probabilities, and constructs a sparse kernel matrix to accelerate Sinkhorn iterations, reducing the computational cost of each iteration from $O(n^2)$ to $\\widetilde{O}(n)$ for a sample of size $n$. Theoretically, we show the proposed estimators for the regularized OT and UOT problems are consistent under mild regularity conditions. Experiments on various synthetic data demonstrate Spar-Sink outperforms mainstream competitors in terms of both estimation error and speed. A real-world echocardiogram data analysis shows Spar-Sink can effectively estimate and visualize cardiac cycles, from which one can identify heart failure and arrhythmia. To evaluate the numerical accuracy of cardiac cycle prediction, we consider the task of predicting the end-systole time point using the end-diastole one. Results show Spar-Sink performs as well as the classical Sinkhorn algorithm, requiring significantly less computational time."
+        }
+      },
+      {
+        "citingPaper": {
+          "paperId": "7b64302d47a859e6bd41589f0c86382328ab29a8",
+          "externalIds": {
+            "ArXiv": "2305.00402",
+            "DBLP": "conf/iclr/NguyenH24",
+            "CorpusId": 258426691
+          },
+          "title": "Sliced Wasserstein Estimation with Control Variates",
+          "venue": "International Conference on Learning Representations",
+          "year": 2023,
+          "authors": [
+            {
+              "authorId": "145546032",
+              "name": "Khai Nguyen"
+            },
+            {
+              "authorId": "3526349",
+              "name": "Nhat Ho"
+            }
+          ],
+          "openAccessPdf": {
+            "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2305.00402, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+          },
+          "abstract": "The sliced Wasserstein (SW) distances between two probability measures are defined as the expectation of the Wasserstein distance between two one-dimensional projections of the two measures. The randomness comes from a projecting direction that is used to project the two input measures to one dimension. Due to the intractability of the expectation, Monte Carlo integration is performed to estimate the value of the SW distance. Despite having various variants, there has been no prior work that improves the Monte Carlo estimation scheme for the SW distance in terms of controlling its variance. To bridge the literature on variance reduction and the literature on the SW distance, we propose computationally efficient control variates to reduce the variance of the empirical estimation of the SW distance. The key idea is to first find Gaussian approximations of projected one-dimensional measures, then we utilize the closed-form of the Wasserstein-2 distance between two Gaussian distributions to design the control variates. In particular, we propose using a lower bound and an upper bound of the Wasserstein-2 distance between two fitted Gaussians as two computationally efficient control variates. We empirically show that the proposed control variate estimators can help to reduce the variance considerably when comparing measures over images and point-clouds. Finally, we demonstrate the favorable performance of the proposed control variate estimators in gradient flows to interpolate between two point-clouds and in deep generative modeling on standard image datasets, such as CIFAR10 and CelebA."
+        }
+      },
+      {
+        "citingPaper": {
+          "paperId": "4e9a5ce403086e8946cb8008c0377d30b9357a60",
+          "externalIds": {
+            "PubMedCentral": "10328540",
+            "DOI": "10.1016/j.ailsci.2023.100068",
+            "CorpusId": 257763741,
+            "PubMed": "37426065"
+          },
+          "title": "Elucidating dynamic cell lineages and gene networks in time-course single cell differentiation",
+          "venue": "Artificial Intelligence in the Life Sciences",
+          "year": 2023,
+          "authors": [
+            {
+              "authorId": "46243254",
+              "name": "Mengrui Zhang"
+            },
+            {
+              "authorId": "2109369847",
+              "name": "Yongkai Chen"
+            },
+            {
+              "authorId": "2162984333",
+              "name": "Dingyi Yu"
+            },
+            {
+              "authorId": "46385973",
+              "name": "Wenxuan Zhong"
+            },
+            {
+              "authorId": "2118092196",
+              "name": "Jingyi Zhang"
+            },
+            {
+              "authorId": "2068053612",
+              "name": "Ping Ma"
+            }
+          ],
+          "openAccessPdf": {
+            "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC10328540, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+          },
+          "abstract": "Single cell RNA sequencing (scRNA-seq) technologies provide researchers with an unprecedented opportunity to exploit cell heterogeneity. For example, the sequenced cells belong to various cell lineages, which may have different cell fates in stem and progenitor cells. Those cells may differentiate into various mature cell types in a cell differentiation process. To trace the behavior of cell differentiation, researchers reconstruct cell lineages and predict cell fates by ordering cells chronologically into a trajectory with a pseudo-time. However, in scRNA-seq experiments, there are no cell-to-cell correspondences along with the time to reconstruct the cell lineages, which creates a significant challenge for cell lineage tracing and cell fate prediction. Therefore, methods that can accurately reconstruct the dynamic cell lineages and predict cell fates are highly desirable. In this article, we develop an innovative machine-learning framework called Cell Smoothing Transformation (CellST) to elucidate the dynamic cell fate paths and construct gene networks in cell differentiation processes. Unlike the existing methods that construct one single bulk cell trajectory, CellST builds cell trajectories and tracks behaviors for each individual cell. Additionally, CellST can predict cell fates even for less frequent cell types. Based on the individual cell fate trajectories, CellST can further construct dynamic gene networks to model gene-gene relationships along the cell differentiation process and discover critical genes that potentially regulate cells into various mature cell types."
+        }
+      },
+      {
+        "citingPaper": {
+          "paperId": "5ed7858bf78fb93fd738ff75b0cbb8d07ce29446",
+          "externalIds": {
+            "DBLP": "journals/jcgs/LiYM23",
+            "DOI": "10.1080/10618600.2023.2183213",
+            "CorpusId": 257179867
+          },
+          "title": "Scalable Model-Free Feature Screening via Sliced-Wasserstein Dependency",
+          "venue": "Journal of Computational And Graphical Statistics",
+          "year": 2023,
+          "authors": [
+            {
+              "authorId": "2149201574",
+              "name": "Tao Li"
+            },
+            {
+              "authorId": "1491885364",
+              "name": "Jun Yu"
+            },
+            {
+              "authorId": "2092655069",
+              "name": "Cheng Meng"
+            }
+          ],
+          "openAccessPdf": {
+            "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1080/10618600.2023.2183213?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/10618600.2023.2183213, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+          },
+          "abstract": "Abstract We consider the model-free feature screening problem that aims to discard non-informative features before downstream analysis. Most of the existing feature screening approaches have at least quadratic computational cost with respect to the sample size n, thus, may suffer from a huge computational burden when n is large. To alleviate the computational burden, we propose a scalable model-free sure independence screening approach. This approach is based on the so-called sliced-Wasserstein dependency, a novel metric that measures the dependence between two random variables. Specifically, we quantify the dependence between two random variables by measuring the sliced-Wasserstein distance between their joint distribution and the product of their marginal distributions. For a predictor matrix of size n \u00d7 d, the computational cost for the proposed algorithm is at the order of O(n\u2009log\u2009(n)d), even when the response variable is multivariate. Theoretically, we show the proposed method enjoys both sure screening and rank consistency properties under mild regularity conditions. Numerical studies on various synthetic and real-world datasets demonstrate the superior performance of the proposed method in comparison with mainstream competitors, requiring significantly less computational time. Supplementary materials for this article are available online."
+        }
+      },
+      {
+        "citingPaper": {
+          "paperId": "315413d3e006f98daf67ca01d70c443a8403c533",
+          "externalIds": {
+            "ArXiv": "2212.00354",
+            "DOI": "10.4208/csiam-am.SO-2022-0044",
+            "CorpusId": 254125039
+          },
+          "title": "The Double Regularization Method for Capacity Constrained Optimal Transport",
+          "venue": "CSIAM Transactions on Applied Mathematics",
+          "year": 2022,
+          "authors": [
+            {
+              "authorId": "2112665343",
+              "name": "Tian Wu"
+            },
+            {
+              "authorId": "2055427927",
+              "name": "Qi Cheng"
+            },
+            {
+              "authorId": "1390878075",
+              "name": "Zihao Wang"
+            },
+            {
+              "authorId": "2152739440",
+              "name": "Chao Zhang"
+            },
+            {
+              "authorId": "2064457324",
+              "name": "B. Bai"
+            },
+            {
+              "authorId": "2161822179",
+              "name": "Zhongyi Huang"
+            },
+            {
+              "authorId": "2119799056",
+              "name": "Hao Wu"
+            }
+          ],
+          "openAccessPdf": {
+            "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2212.00354, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+          },
+          "abstract": "Capacity constrained optimal transport is a variant of optimal transport, which adds extra constraints on the set of feasible couplings in the original optimal transport problem to limit the mass transported between each pair of source and sink. Based on this setting, constrained optimal transport has numerous applications, e.g., finance, network flow. However, due to the large number of constraints in this problem, existing algorithms are both time-consuming and space-consuming. In this paper, inspired by entropic regularization for the classical optimal transport problem, we introduce a novel regularization term for capacity constrained optimal transport. The regularized problem naturally satisfies the capacity constraints and consequently makes it possible to analyze the duality. Unlike the matrix-vector multiplication in the alternate iteration scheme for solving classical optimal transport, in our algorithm, each alternate iteration step is to solve several single-variable equations. Fortunately, we find that each of these equations corresponds to a single-variable monotonic function, and we convert solving these equations into finding the unique zero point of each single-variable monotonic function with Newton's method. Extensive numerical experiments demonstrate that our proposed method has a significant advantage in terms of accuracy, efficiency, and memory consumption compared with existing methods."
+        }
+      },
+      {
+        "citingPaper": {
+          "paperId": "da20329f34b10521ad98bdc9cd4c27de3f6a8d52",
+          "externalIds": {
+            "DBLP": "conf/tagml/BonetCDC23",
+            "ArXiv": "2211.10066",
+            "DOI": "10.48550/arXiv.2211.10066",
+            "CorpusId": 253707993
+          },
+          "title": "Hyperbolic Sliced-Wasserstein via Geodesic and Horospherical Projections",
+          "venue": "TAG-ML",
+          "year": 2022,
+          "authors": [
+            {
+              "authorId": "2133448960",
+              "name": "Cl\u00e9ment Bonet"
+            },
+            {
+              "authorId": "1766987",
+              "name": "L. Chapel"
+            },
+            {
+              "authorId": "3407508",
+              "name": "Lucas Drumetz"
+            },
+            {
+              "authorId": "145374281",
+              "name": "N. Courty"
+            }
+          ],
+          "openAccessPdf": {
+            "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2211.10066, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+          },
+          "abstract": "It has been shown beneficial for many types of data which present an underlying hierarchical structure to be embedded in hyperbolic spaces. Consequently, many tools of machine learning were extended to such spaces, but only few discrepancies to compare probability distributions defined over those spaces exist. Among the possible candidates, optimal transport distances are well defined on such Riemannian manifolds and enjoy strong theoretical properties, but suffer from high computational cost. On Euclidean spaces, sliced-Wasserstein distances, which leverage a closed-form of the Wasserstein distance in one dimension, are more computationally efficient, but are not readily available on hyperbolic spaces. In this work, we propose to derive novel hyperbolic sliced-Wasserstein discrepancies. These constructions use projections on the underlying geodesics either along horospheres or geodesics. We study and compare them on different tasks where hyperbolic representations are relevant, such as sampling or image classification."
+        }
+      },
+      {
+        "citingPaper": {
+          "paperId": "b70daa1625685ee06e64c75b766d868cc095b0de",
+          "externalIds": {
+            "ArXiv": "2205.13573",
+            "DBLP": "journals/corr/abs-2205-13573",
+            "DOI": "10.1080/10618600.2023.2165500",
+            "CorpusId": 249151813
+          },
+          "title": "Efficient Approximation of Gromov-Wasserstein Distance Using Importance Sparsification",
+          "venue": "Journal of Computational And Graphical Statistics",
+          "year": 2022,
+          "authors": [
+            {
+              "authorId": "2145711750",
+              "name": "Mengyu Li"
+            },
+            {
+              "authorId": "1491885364",
+              "name": "Jun Yu"
+            },
+            {
+              "authorId": "2146235527",
+              "name": "Hongteng Xu"
+            },
+            {
+              "authorId": null,
+              "name": "Cheng Meng"
+            }
+          ],
+          "openAccessPdf": {
+            "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2205.13573, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+          },
+          "abstract": "Abstract As a valid metric of metric-measure spaces, Gromov-Wasserstein (GW) distance has shown the potential for matching problems of structured data like point clouds and graphs. However, its application in practice is limited due to the high computational complexity. To overcome this challenge, we propose a novel importance sparsification method, called Spar-GW, to approximate GW distance efficiently. In particular, instead of considering a dense coupling matrix, our method leverages a simple but effective sampling strategy to construct a sparse coupling matrix and update it with few computations. The proposed Spar-GW method is applicable to the GW distance with arbitrary ground cost, and it reduces the complexity from O(n4) to O(n2+\u03b4) for an arbitrary small \u03b4>0. Theoretically, the convergence and consistency of the proposed estimation for GW distance are established under mild regularity conditions. In addition, this method can be extended to approximate the variants of GW distance, including the entropic GW distance, the fused GW distance, and the unbalanced GW distance. Experiments show the superiority of our Spar-GW to state-of-the-art methods in both synthetic and real-world tasks. Supplementary materials for this article are available online."
+        }
+      }
+    ]
+  },
+  "CorpusID:265319723": {
+    "offset": 0,
+    "data": [
+      {
+        "citingPaper": {
+          "paperId": "0d60946787aa796b9cbf258aea661085348071bf",
+          "externalIds": {
+            "DBLP": "journals/pr/JiaWSDLYQ25",
+            "DOI": "10.1016/j.patcog.2025.111718",
+            "CorpusId": 278265274
+          },
+          "title": "Efficient group based Hilbert encoding and decoding algorithms",
+          "venue": "Pattern Recognition",
+          "year": 2025,
+          "authors": [
+            {
+              "authorId": "50493144",
+              "name": "Lianyin Jia"
+            },
+            {
+              "authorId": "50695602",
+              "name": "Songyu Wang"
+            },
+            {
+              "authorId": "2267727613",
+              "name": "Shaowen Sun"
+            },
+            {
+              "authorId": "8847780",
+              "name": "Jiaman Ding"
+            },
+            {
+              "authorId": "2333082145",
+              "name": "Mengjuan Li"
+            },
+            {
+              "authorId": "1969022",
+              "name": "Jinguo You"
+            },
+            {
+              "authorId": "2358692551",
+              "name": "Shaojie Qiao"
+            }
+          ],
+          "openAccessPdf": {
+            "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.patcog.2025.111718?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.patcog.2025.111718, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+          },
+          "abstract": null
+        }
+      }
+    ]
+  },
+  "CorpusID:247444606": {
+    "offset": 0,
+    "data": [
+      {
+        "citingPaper": {
+          "paperId": "76a0d403f5e62bbddabae9946e14cc0aaec2a640",
+          "externalIds": {
+            "DOI": "10.3390/rs17243966",
+            "CorpusId": 283717344
+          },
+          "title": "A Comprehensive Review on Hyperspectral Image Lossless Compression Algorithms",
+          "venue": "Remote Sensing",
+          "year": 2025,
+          "authors": [
+            {
+              "authorId": "2240131338",
+              "name": "Shumin Liu"
+            },
+            {
+              "authorId": "2384106996",
+              "name": "Fahad Saeed"
+            },
+            {
+              "authorId": "2311165668",
+              "name": "Zhenghui Yang"
+            },
+            {
+              "authorId": "2265487970",
+              "name": "Jie Chen"
+            }
+          ],
+          "openAccessPdf": {
+            "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3390/rs17243966?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3390/rs17243966, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+          },
+          "abstract": "The rapid advancement of imaging sensors and optical filters has significantly increased the number of spectral bands captured in hyperspectral images, leading to a substantial rise in data volume. This creates major challenges for data transmission and storage, making hyperspectral image compression a crucial area of research. Compression techniques can be either lossy or lossless, each employing distinct strategies to maximize efficiency. To provide a more focused and comprehensive analysis, this review concentrates exclusively on lossless compression, which is categorized into transform, prediction, and deep learning-based methods. Each category is systematically examined, with particular emphasis on the underlying principles and the strategies adopted to enhance compression performance. In addition to the core algorithms, encoding and scanning orders are also discussed, which is an essential aspect that is often overlooked in other reviews. By integrating these aspects into a unified framework, this paper offers an up-to-date and in-depth overview of the methodologies, trends, and challenges in lossless hyperspectral image compression."
+        }
+      },
+      {
+        "citingPaper": {
+          "paperId": "61253cb44a62723de097e6b3706ead3d6a223771",
+          "externalIds": {
+            "DOI": "10.1002/adfm.202508763",
+            "CorpusId": 282969477
+          },
+          "title": "Patterning the Void: Combining L\u2010Systems with Archimedean Tessellations as a Perspective for Tissue Engineering Scaffolds",
+          "venue": "Advanced Functional Materials",
+          "year": 2025,
+          "authors": [
+            {
+              "authorId": "2283173143",
+              "name": "Maria Kalogeropoulou"
+            },
+            {
+              "authorId": "1401237546",
+              "name": "Kenny A. van Kampen"
+            },
+            {
+              "authorId": "1411764676",
+              "name": "Pierpaolo Fucile"
+            },
+            {
+              "authorId": "2250153117",
+              "name": "Carlos Mota"
+            },
+            {
+              "authorId": "2244414559",
+              "name": "L. Moroni"
+            }
+          ],
+          "openAccessPdf": {
+            "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1002/adfm.202508763?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/adfm.202508763, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+          },
+          "abstract": "Scaffold architecture plays a crucial role in tissue regeneration. Common scaffold design typically involves defining an outer shape and subsequently filling it with a conventional infill pattern. Here, a novel multi\u2010scale design approach is proposed, which uses L\u2010fractals with regular outer borders as the constituent tiles of an Archimedean tessellation. To assess tile\u2010to\u2010tile attachment, different force application sites are studied experimentally and computationally. While the porosity of all tiles is similar, their responses to tensile loading are vastly different, exhibiting moduli ranging from 1 to 100 MPa and distinct deformation morphologies. Fractal tiles are also evaluated for their In vitro performance, using human mesenchymal stromal cells (hMSCs). After 21 days in culture, geometry\u2010dependent metabolic activity, tissue growth and cytoskeleton alignment are observed, underscoring their potential value for tissue engineering applications. By treating each tile and gripping configuration as an individual unit, more than 4000 possible Archimedean combinations are identified, with this number exceeding 55 000 when order specificity is considered. Characterization of Archimedean\u2010fractal combinations reveals that individual tiles exhibit deformations similar to those observed during single\u2010tile tests. This study demonstrates a novel multi\u2010scale design approach with potential applications in tissue regeneration."
+        }
+      },
+      {
+        "citingPaper": {
+          "paperId": "31fb0d2df6194e579737bb94e37149e0d8c7c9b0",
+          "externalIds": {
+            "DBLP": "journals/aeog/SuZXLQZC25",
+            "DOI": "10.1016/j.jag.2025.104860",
+            "CorpusId": 281589011
+          },
+          "title": "Geospatial grid management: A comprehensive framework and systematic review of subdivision, encoding, indexing and storage",
+          "venue": "International Journal of Applied Earth Observation and Geoinformation",
+          "year": 2025,
+          "authors": [
+            {
+              "authorId": "2381295960",
+              "name": "Yuanhao Su"
+            },
+            {
+              "authorId": "67346792",
+              "name": "Daoye Zhu"
+            },
+            {
+              "authorId": "2346293455",
+              "name": "Boyong Xiao"
+            },
+            {
+              "authorId": "2346692695",
+              "name": "Shuang Li"
+            },
+            {
+              "authorId": "2141513983",
+              "name": "Tengteng Qu"
+            },
+            {
+              "authorId": "3211520",
+              "name": "Weixin Zhai"
+            },
+            {
+              "authorId": "2268600118",
+              "name": "Chengqi Cheng"
+            }
+          ],
+          "openAccessPdf": {
+            "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.jag.2025.104860?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.jag.2025.104860, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+          },
+          "abstract": null
+        }
+      },
+      {
+        "citingPaper": {
+          "paperId": "7ae9103055c5ec16ef370895db50c443d5b56e0a",
+          "externalIds": {
+            "DBLP": "journals/is/MunozFHS26",
+            "DOI": "10.1016/j.is.2025.102624",
+            "CorpusId": 281347406
+          },
+          "title": "Estimating the compressibility of raster data",
+          "venue": "Information Systems",
+          "year": 2025,
+          "authors": [
+            {
+              "authorId": "2323516383",
+              "name": "Martita Mu\u00f1oz"
+            },
+            {
+              "authorId": "1403567226",
+              "name": "Jos\u00e9 Fuentes-Sep\u00falveda"
+            },
+            {
+              "authorId": "2323599793",
+              "name": "Cecilia Hern\u00e1ndez"
+            },
+            {
+              "authorId": "2302263134",
+              "name": "Diego Seco"
+            }
+          ],
+          "openAccessPdf": {
+            "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.is.2025.102624?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.is.2025.102624, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+          },
+          "abstract": null
+        }
+      },
+      {
+        "citingPaper": {
+          "paperId": "133531ce8dafbf75789cc4d5ae0f79e5b7ba7127",
+          "externalIds": {
+            "DBLP": "journals/jksucis/YanYMZS24",
+            "DOI": "10.1016/j.jksuci.2024.102085",
+            "CorpusId": 270457695
+          },
+          "title": "Achieving local differential location privacy protection in 3D space via Hilbert encoding and optimized random response",
+          "venue": "Journal of King Saud University: Computer and Information Sciences",
+          "year": 2024,
+          "authors": [
+            {
+              "authorId": "2296572931",
+              "name": "Yan Yan"
+            },
+            {
+              "authorId": "2233588547",
+              "name": "Pengbin Yan"
+            },
+            {
+              "authorId": "2286198049",
+              "name": "Adnan Mahmood"
+            },
+            {
+              "authorId": "2145956344",
+              "name": "Yang Zhang"
+            },
+            {
+              "authorId": "2242722882",
+              "name": "Qaun Z. Sheng"
+            }
+          ],
+          "openAccessPdf": {
+            "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.jksuci.2024.102085?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.jksuci.2024.102085, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+          },
+          "abstract": null
+        }
+      },
+      {
+        "citingPaper": {
+          "paperId": "6f67d10e0c5024fce5b153ebafa47419d0617be7",
+          "externalIds": {
+            "DBLP": "journals/concurrency/YanYMXS24",
+            "DOI": "10.1002/cpe.8111",
+            "CorpusId": 269101715
+          },
+          "title": "Towards achieving geo\u2010indistinguishability for 3D GPS location: A 3D Laplace mechanism approach",
+          "venue": "Concurrency and Computation",
+          "year": 2024,
+          "authors": [
+            {
+              "authorId": "2296572931",
+              "name": "Yan Yan"
+            },
+            {
+              "authorId": "2233588547",
+              "name": "Pengbin Yan"
+            },
+            {
+              "authorId": "2286198049",
+              "name": "Adnan Mahmood"
+            },
+            {
+              "authorId": "2152480287",
+              "name": "Fei Xu"
+            },
+            {
+              "authorId": "2296352684",
+              "name": "Quan Z. Sheng"
+            }
+          ],
+          "openAccessPdf": {
+            "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1002/cpe.8111?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/cpe.8111, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+          },
+          "abstract": "As the scope of human exploration continues to expand from land to space and the oceans, location\u2010based data analysis and services are facing unprecedented opportunities and challenges. The wide application of various services based on spatial location in the fields of medical, transportation, financial, social and so forth not only provides great convenience but also exposes the disadvantages of location privacy leakage. Most present location privacy protection solutions are only relevant to 2D locations. However, with the widespread use of positioning\u2010enabled aircraft, sensing devices and acquisition equipment, there is an urgent need to achieve privacy protection for 3D spatial location data. Therefore, this article proposes a 3D geo\u2010indistinguishability perturbation method for 3D GPS Locations. The suggested approach calculates GPS coordinate perturbation accurately using the 3D Laplace mechanism, allowing for point\u2010to\u2010point perturbation while protecting the privacy of 3D spatial GPS coordinates. Experimental examination of real spatial location datasets demonstrates that the proposed 3D spatial location perturbation method outperforms other existing methods in terms of location service quality loss, data availability, and operational efficiency with the same privacy budget."
+        }
+      },
+      {
+        "citingPaper": {
+          "paperId": "811bad48d9793240e64ee7281545a0180787347b",
+          "externalIds": {
+            "DOI": "10.32410/huj-10505",
+            "CorpusId": 267342821
+          },
+          "title": "\u0628\u0627\u0634\u062a\u0631\u06a9\u0631\u062f\u0646\u06cc \u0626\u06d5\u062f\u0627\u06cc \u0628\u0646\u06a9\u06d5\u062f\u0631\u0627\u0648\u06d5\u06cc \u0641\u06d5\u0632\u0627\u06cc\u06cc \u0644\u06d5\u0633\u06d5\u0631 \u0628\u0646\u06d5\u0645\u0627\u06cc \u062a\u06ce\u06a9\u06d5\u06b5\u0649 \u0641\u06ce\u0631\u0628\u0648\u0648\u0646\u06cc \u0626\u0627\u0645\u06ce\u0631\u06cc \u0648 \u067e\u06ce\u06a9\u0647\u0627\u062a\u06d5\u06cc \u062f\u0627\u062a\u0627\u0649 \u0647\u064a\u0644\u0649 \u0647\u06cc\u0644\u0628\u06ce\u0631\u062a",
+          "venue": "Halabja University Journal",
+          "year": 2023,
+          "authors": [
+            {
+              "authorId": "2282010763",
+              "name": "Galawizh Muhammad Najeeb"
+            },
+            {
+              "authorId": "145614739",
+              "name": "Nzar A. Ali"
+            }
+          ],
+          "openAccessPdf": {
+            "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.32410/huj-10505?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.32410/huj-10505, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+          },
+          "abstract": "\u064a\u0642\u062f\u0645 \u0647\u0630\u0627 \u0627\u0644\u0639\u0645\u0644 \u0648\u064a\u062d\u0644\u0644 \u0646\u0647\u062c\u064b\u0627 \u062c\u062f\u064a\u062f\u064b\u0627 \u0644\u0644\u0641\u0647\u0631\u0633\u0629 \u0645\u062a\u0639\u062f\u062f\u0629 \u0627\u0644\u0623\u0628\u0639\u0627\u062f. \u064a\u0639\u062a\u0645\u062f \u0639\u0644\u0649 \u0645\u0641\u0627\u0647\u064a\u0645 \u0627\u0644\u0641\u0647\u0631\u0633\u0629 \u0627\u0644\u0645\u0643\u0627\u0646\u064a\u0629 \u0627\u0644\u0645\u062e\u062a\u0644\u0637\u0629 \u0627\u0644\u0645\u0643\u062a\u0633\u0628\u0629 \u0628\u0627\u0633\u062a\u062e\u062f\u0627\u0645 \u062e\u0648\u0627\u0631\u0632\u0645\u064a\u0629 \u0645\u0646\u062d\u0646\u0649 \u0647\u064a\u0644\u0628\u0631\u062a \u0644\u0645\u0644\u0621 \u0627\u0644\u0641\u0631\u0627\u063a \u0645\u0639 \u0627\u0644\u062a\u0639\u0644\u0645 \u0627\u0644\u0622\u0644\u064a. \u0627\u0633\u062a\u062e\u062f\u0627\u0645 \u062e\u0648\u0627\u0631\u0632\u0645\u064a\u0629 Hilbert \u0644\u0644\u062d\u0635\u0648\u0644 \u0639\u0644\u0649 \u0641\u0647\u0631\u0633\u0629 \u0644\u0643\u0644 \u0643\u0627\u0626\u0646 \u0645\u0643\u0627\u0646\u064a (\u0646\u0642\u0637\u0629 \u060c \u062e\u0637 \u060c \u0645\u0636\u0644\u0639) \u060c \u062b\u0645 \u062a\u0646\u0641\u064a\u0630 \u0623\u0642\u0631\u0628 \u0627\u0633\u062a\u0639\u0644\u0627\u0645\u0627\u062a \u062c\u0627\u0631 \u0641\u064a \u0627\u0644\u062a\u0642\u0646\u064a\u0629 \u0627\u0644\u062a\u0642\u0644\u064a\u062f\u064a\u0629. \u0627\u0644\u0627\u0633\u062a\u0641\u0627\u062f\u0629 \u0645\u0646 \u0637\u0631\u064a\u0642\u0629 \u0627\u0644\u062a\u0639\u0644\u0645 \u0627\u0644\u0622\u0644\u064a \u0644\u062a\u0639\u0644\u0645 \u0645\u0624\u0634\u0631\u0627\u062a \u0627\u0644\u0643\u0627\u0626\u0646\u0627\u062a \u0627\u0644\u0645\u0643\u0627\u0646\u064a\u0629 \u060c \u0641\u064a \u0627\u0644\u0637\u0631\u064a\u0642\u0629 \u0627\u0644\u062a\u064a \u062a\u0645 \u062a\u0639\u0644\u0645\u0647\u0627 \u060c \u0627\u0633\u062a\u062e\u062f\u0645\u0646\u0627 \u0623\u064a\u0636\u064b\u0627 \u0645\u0646\u062d\u0646\u0649 \u0647\u064a\u0644\u0628\u0631\u062a \u0644\u0641\u0647\u0631\u0633\u0629 \u0627\u0644\u0643\u0627\u0626\u0646\u0627\u062a \u0627\u0644\u0645\u0643\u0627\u0646\u064a\u0629 \u0643\u0645\u0627 \u0641\u064a \u0627\u0644\u0637\u0631\u064a\u0642\u0629 \u0627\u0644\u062a\u0642\u0644\u064a\u062f\u064a\u0629 \u060c \u0648\u062a\u0639\u0644\u0645 \u0627\u0644\u0645\u0624\u0634\u0631\u0627\u062a \u060c \u062b\u0645 \u062a\u0646\u0641\u064a\u0630 \u0627\u0633\u062a\u0639\u0644\u0627\u0645 \u0627\u0644\u062c\u0627\u0631 \u0627\u0644\u0623\u0642\u0631\u0628 \u0643\u0645\u0627 \u0647\u0648 \u0627\u0644\u062d\u0627\u0644 \u0641\u064a \u0627\u0644\u0637\u0631\u064a\u0642\u0629 \u0627\u0644\u062a\u0642\u0644\u064a\u062f\u064a\u0629 \u060c \u0648\u062d\u0633\u0627\u0628 \u0648\u0642\u062a \u0627\u0644\u062a\u0646\u0641\u064a\u0630 \u0623\u062e\u064a\u0631\u064b\u0627. \u0627\u0644\u0646\u062a\u064a\u062c\u0629 \u0627\u0644\u0645\u0647\u0645\u0629 \u0627\u0644\u062a\u064a \u062a\u062a\u062c\u0627\u0648\u0632 \u062e\u0648\u0627\u0631\u0632\u0645\u064a\u0629 \u0641\u0647\u0631\u0633\u0629 \u0627\u0644\u062a\u0639\u0644\u0645 \u0627\u0644\u0645\u062e\u062a\u0644\u0637 \u0627\u0644\u0645\u0642\u062a\u0631\u062d\u0629 (HLI) \u0648\u0647\u064a \u062a\u062d\u0633\u064a\u0646 \u0627\u0644\u0623\u062f\u0627\u0621 \u0639\u0644\u0649 \u0645\u0646\u062d\u0646\u0649 \u0647\u064a\u0644\u0628\u0631\u062a \u0631\u0627\u0626\u0639\u0629 \u0641\u064a \u0627\u0644\u0637\u0631\u064a\u0642\u0629 \u0627\u0644\u0645\u0643\u062a\u0633\u0628\u0629 \u0645\u0646 \u062e\u0644\u0627\u0644 \u0627\u0644\u0645\u0642\u0627\u0631\u0646\u0629 \u0628\u064a\u0646 \u0627\u0644\u0637\u0631\u0642 \u0627\u0644\u062a\u0642\u0644\u064a\u062f\u064a\u0629 \u0648\u0627\u0644\u0645\u062a\u0639\u0644\u0645\u0629 \u0648\u0627\u0644\u062a\u064a \u062a\u062a\u0645 \u0639\u0646 \u0637\u0631\u064a\u0642 \u062d\u0633\u0627\u0628 \u0648\u0642\u062a \u062a\u0646\u0641\u064a\u0630 \u0643\u0644 \u062a\u0642\u0646\u064a\u0627\u062a \u0645\u0639\u0627\u0644\u062c\u0629 \u0627\u0644\u0627\u0633\u062a\u0639\u0644\u0627\u0645 \u0644\u0640 \u062c\u0645\u064a\u0639 \u0623\u0646\u0648\u0627\u0639 \u0627\u0644\u0643\u0627\u0626\u0646\u0627\u062a \u0627\u0644\u0645\u0643\u0627\u0646\u064a\u0629 \u0627\u0644\u062b\u0644\u0627\u062b\u0629. \u0644\u0642\u062f \u0627\u062e\u062a\u0628\u0631\u0646\u0627 \u0643\u0644\u062a\u0627 \u0637\u0631\u064a\u0642\u062a\u064a\u0646 \u0627\u0644\u0641\u0647\u0631\u0633\u0629 \u0644\u0645\u0642\u0627\u0631\u0646\u0629 \u0648\u062a\u0642\u064a\u064a\u0645 \u0643\u0644\u062a\u0627 \u0627\u0644\u0637\u0631\u064a\u0642\u062a\u064a\u0646 \u060c HLI \u0627\u0644\u0645\u0642\u062a\u0631\u062d\u0629 \u0644\u062f\u064a\u0646\u0627 \u060c \u0644\u0647\u0627 \u0646\u062a\u0627\u0626\u062c \u0645\u0647\u0645\u0629 \u0645\u0646 \u062d\u064a\u062b \u0648\u0642\u062a \u062a\u0646\u0641\u064a\u0630 \u0627\u0644\u0627\u0633\u062a\u0639\u0644\u0627\u0645 \u0623\u0642\u0644 \u0648\u0627\u0644\u0630\u064a \u064a\u0631\u062c\u0639 \u0625\u0644\u0649 \u062a\u062d\u0633\u064a\u0646 \u0623\u062f\u0627\u0621 \u0642\u0627\u0639\u062f\u0629 \u0627\u0644\u0628\u064a\u0627\u0646\u0627\u062a \u0627\u0644\u0645\u0643\u0627\u0646\u064a\u0629. \u062a\u0645 \u062a\u0642\u064a\u064a\u0645 \u0627\u0644\u0641\u0647\u0631\u0633\u0629 \u0627\u0644\u0645\u0642\u062a\u0631\u062d\u0629 \u0645\u0646 \u062e\u0644\u0627\u0644 \u0645\u0646\u062d\u0646\u0649 \u062e\u0635\u0627\u0626\u0635 \u062a\u0634\u063a\u064a\u0644 \u0627\u0644\u0645\u0633\u062a\u0642\u0628\u0650\u0644 (\u0645\u0646\u062d\u0646\u0649 ROC) \u0644\u0646\u0645\u0648\u0630\u062c \u0623\u0645\u062b\u0644\u064a\u0629 \u0627\u0644\u0646\u0638\u0627\u0645 \u060c \u0648\u0643\u0630\u0644\u0643 \u0627\u0644\u0645\u0642\u0627\u064a\u064a\u0633 \u0627\u0644\u0625\u062d\u0635\u0627\u0626\u064a\u0629 MSE \u0648 R2. \n\u00a0 \n\u067e\u0648\u062e\u062a\u06d5 \n\u0626\u06d5\u0645 \u06a9\u0627\u0631\u06d5 \u0695\u06ce\u0628\u0627\u0632\u06ce\u06a9\u06cc \u0646\u0648\u06ce \u0628\u06c6 \u0626\u06cc\u0646\u062f\u06ce\u06a9\u0633\u06cc \u0641\u0631\u06d5\u0695\u06d5\u0647\u06d5\u0646\u062f \u062f\u06d5\u0646\u0627\u0633\u06ce\u0646\u06ce\u062a \u0648 \u0634\u06cc\u06a9\u0627\u0631\u06cc \u062f\u06d5\u06a9\u0627\u062a. \u0644\u06d5\u0633\u06d5\u0631 \u0628\u0646\u06d5\u0645\u0627\u06cc \u0686\u06d5\u0645\u06a9\u06d5\u06a9\u0627\u0646\u06cc \u0626\u06cc\u0646\u062f\u06ce\u06a9\u0633\u06a9\u0631\u062f\u0646\u06cc \u0641\u06d5\u0632\u0627\u06cc\u06cc \u0641\u06ce\u0631\u0628\u0648\u0648\u06cc \u062a\u06ce\u06a9\u06d5\u06b5\u06d5 \u0628\u06d5 \u0628\u06d5\u06a9\u0627\u0631\u0647\u06ce\u0646\u0627\u0646\u06cc \u0626\u06d5\u0644\u06af\u06c6\u0631\u06cc\u062a\u0645\u06d5\u06a9\u0627\u0646\u06cc\u00a0 \u067e\u0695\u06a9\u0631\u062f\u0646\u06d5\u0648\u06d5\u06cc \u0628\u06c6\u0634\u0627\u06cc\u06cc \u0647\u06cc\u0644\u0628\u06ce\u0631\u062a \u0644\u06d5\u06af\u06d5\u06b5 \u0641\u06ce\u0631\u0628\u0648\u0648\u0646\u06cc \u0626\u0627\u0645\u06ce\u0631. \u0628\u06d5\u06a9\u0627\u0631\u0647\u06ce\u0646\u0627\u0646\u06cc \u0626\u06d5\u0644\u06af\u06c6\u0631\u06cc\u062a\u0645\u06d5\u06a9\u06d5\u06cc \u0647\u06cc\u0644\u0628\u06ce\u0631\u062a \u0628\u06c6 \u0628\u06d5\u062f\u06d5\u0633\u062a\u0647\u06ce\u0646\u0627\u0646\u06cc \u0626\u06cc\u0646\u062f\u06ce\u06a9\u0633\u06a9\u0631\u062f\u0646 \u0628\u06c6 \u0647\u06d5\u0631 \u0634\u062a\u06ce\u06a9\u06cc \u0641\u06d5\u0632\u0627\u06cc\u06cc (\u062e\u0627\u06b5\u060c \u0647\u06ce\u06b5\u060c \u0641\u0631\u06d5\u06af\u06c6\u0634\u06d5)\u060c \u067e\u0627\u0634\u0627\u0646 \u062c\u06ce\u0628\u06d5\u062c\u06ce\u06a9\u0631\u062f\u0646\u06cc \u067e\u0631\u0633\u06cc\u0627\u0631\u06d5\u06a9\u0627\u0646\u06cc \u0646\u0632\u06cc\u06a9\u062a\u0631\u06cc\u0646 \u062f\u0631\u0627\u0648\u0633\u06ce \u0628\u06d5 \u062a\u06d5\u06a9\u0646\u06cc\u06a9\u06ce\u06a9\u06cc \u062a\u06d5\u0642\u0644\u06cc\u062f\u06cc. \u0628\u06d5 \u0648\u06d5\u0631\u06af\u0631\u062a\u0646\u06cc \u0633\u0648\u0648\u062f \u0644\u06d5 \u0634\u06ce\u0648\u0627\u0632\u06cc \u0641\u06ce\u0631\u0628\u0648\u0648\u0646\u06cc \u0626\u0627\u0645\u06ce\u0631 \u0628\u06c6 \u0641\u06ce\u0631\u0628\u0648\u0648\u0646\u06cc \u067e\u06ce\u0648\u06d5\u0631\u06d5\u06a9\u0627\u0646\u06cc \u0634\u062a\u06d5 \u0641\u06d5\u0632\u0627\u06cc\u06cc\u06d5\u06a9\u0627\u0646\u060c \u0644\u06d5 \u0634\u06ce\u0648\u0627\u0632\u06cc \u0641\u06ce\u0631\u0628\u0648\u0648\u062f\u0627 \u0626\u06ce\u0645\u06d5 \u0626\u06d5\u0644\u06af\u06c6\u0631\u06cc\u062a\u0645\u06cc \u0647\u06cc\u0644\u0628\u06ce\u0631\u062a\u0645\u0627\u0646 \u0628\u06d5\u06a9\u0627\u0631\u0647\u06ce\u0646\u0627 \u0628\u06c6 \u0626\u06cc\u0646\u062f\u06ce\u06a9\u0633\u06a9\u0631\u062f\u0646\u06cc \u0634\u062a\u06d5 \u0641\u06d5\u0632\u0627\u06cc\u06cc\u06d5\u06a9\u0627\u0646 \u0648\u06d5\u06a9 \u0644\u06d5 \u0634\u06ce\u0648\u0627\u0632\u06cc \u062a\u06d5\u0642\u0644\u06cc\u062f\u06cc\u062f\u0627\u060c \u0648 \u0641\u06ce\u0631\u0628\u0648\u0648\u0646\u06cc \u0626\u06d5\u0648 \u067e\u06ce\u0648\u06d5\u0631\u0627\u0646\u06d5\u060c \u067e\u0627\u0634\u0627\u0646 \u067e\u0631\u0633\u06cc\u0627\u0631\u06cc \u0646\u0632\u06cc\u06a9\u062a\u0631\u06cc\u0646 \u062f\u0631\u0627\u0648\u0633\u06ce \u0648\u06d5\u06a9 \u0644\u06d5 \u062a\u06d5\u0642\u0644\u06cc\u062f\u06cc\u062f\u0627 \u062c\u06ce\u0628\u06d5\u062c\u06ce \u0628\u06a9\u06d5\u06cc\u0646\u060c \u0644\u06d5 \u06a9\u06c6\u062a\u0627\u06cc\u06cc\u062f\u0627 \u06a9\u0627\u062a\u06cc \u062c\u06ce\u0628\u06d5\u062c\u06ce\u06a9\u0631\u062f\u0646 \u062d\u06cc\u0633\u0627\u0628 \u062f\u06d5\u06a9\u06d5\u06cc\u0646. \u0626\u06d5\u0646\u062c\u0627\u0645\u06ce\u06a9\u06cc \u06af\u0631\u0646\u06af \u06a9\u06d5 \u0644\u06d5 \u0626\u06d5\u0644\u06af\u06c6\u0631\u06cc\u062a\u0645\u06ce\u06a9\u06cc \u067e\u06ce\u0634\u0646\u06cc\u0627\u0631\u06a9\u0631\u0627\u0648\u06cc \u0626\u06cc\u0646\u062f\u06ce\u06a9\u0633\u06cc \u0641\u06ce\u0631\u0628\u0648\u0648\u0646\u06cc \u062a\u06ce\u06a9\u06d5\u06b5\u0627\u0648 (HLI) \u062a\u06ce\u062f\u06d5\u067e\u06d5\u0695\u06ce\u062a \u06a9\u06d5 \u0628\u0627\u0634\u062a\u0631\u0628\u0648\u0648\u0646\u06cc \u0626\u06d5\u062f\u0627\u06cc \u06a9\u0627\u0631\u06a9\u0631\u062f\u0646\u06d5 \u0628\u06d5\u0633\u06d5\u0631 \u06a9\u06ce\u0648\u06cc \u0647\u06cc\u0644\u0628\u06ce\u0631\u062a\u062f\u0627 \u0644\u06d5 \u0634\u06ce\u0648\u0627\u0632\u06cc \u0641\u06ce\u0631\u0628\u0648\u0648\u062f\u0627 \u06af\u06d5\u0648\u0631\u06d5\u06cc\u06d5 \u0628\u06d5 \u0628\u06d5\u0631\u0627\u0648\u0631\u062f\u06a9\u0631\u062f\u0646\u06cc \u0646\u06ce\u0648\u0627\u0646 \u0634\u06ce\u0648\u0627\u0632\u06d5 \u062a\u06d5\u0642\u0644\u06cc\u062f\u06cc \u0648 \u0641\u06ce\u0631\u0628\u0648\u0648\u06d5\u06a9\u0627\u0646 \u06a9\u06d5 \u0644\u06d5\u0695\u06ce\u06af\u06d5\u06cc \u062d\u06cc\u0633\u0627\u0628\u06a9\u0631\u062f\u0646\u06cc \u06a9\u0627\u062a\u06cc \u062c\u06ce\u0628\u06d5\u062c\u06ce\u06a9\u0631\u062f\u0646\u06cc \u0647\u06d5\u0631 \u062a\u06d5\u06a9\u0646\u06cc\u06a9\u06ce\u06a9\u06cc \u067e\u0631\u06c6\u0633\u06ce\u0633\u06cc \u067e\u0631\u0633\u06cc\u0627\u0631 \u0628\u06c6 \u0626\u06d5\u0646\u062c\u0627\u0645 \u062f\u06d5\u062f\u0631\u06ce\u062a \u0647\u06d5\u0631 \u0633\u06ce \u062c\u06c6\u0631\u06cc \u0634\u062a\u06d5 \u0641\u06d5\u0632\u0627\u06cc\u06cc\u06d5\u06a9\u0627\u0646. \u0626\u06ce\u0645\u06d5 \u0647\u06d5\u0631\u062f\u0648\u0648 \u0634\u06ce\u0648\u0627\u0632\u06cc \u0626\u06cc\u0646\u062f\u06ce\u06a9\u0633\u06a9\u0631\u062f\u0646\u0645\u0627\u0646 \u062a\u0627\u0642\u06cc\u06a9\u0631\u062f\u06d5\u0648\u06d5 \u0628\u06c6 \u0628\u06d5\u0631\u0627\u0648\u0631\u062f\u06a9\u0631\u062f\u0646 \u0648 \u0647\u06d5\u06b5\u0633\u06d5\u0646\u06af\u0627\u0646\u062f\u0646\u06cc \u0647\u06d5\u0631\u062f\u0648\u0648 \u062a\u06d5\u06a9\u0646\u06cc\u06a9\u06d5\u06a9\u06d5\u060c HLI \u067e\u06ce\u0634\u0646\u06cc\u0627\u0631\u06a9\u0631\u0627\u0648\u06cc \u0626\u06ce\u0645\u06d5\u060c \u0626\u06d5\u0646\u062c\u0627\u0645\u06d5 \u0628\u06d5\u0631\u0686\u0627\u0648\u06d5\u06a9\u0627\u0646\u06cc \u0647\u06d5\u06cc\u06d5 \u0644\u06d5\u0695\u0648\u0648\u06cc \u06a9\u06d5\u0645\u062a\u0631 \u0644\u06d5 \u06a9\u0627\u062a\u06cc \u062c\u06ce\u0628\u06d5\u062c\u06ce\u06a9\u0631\u062f\u0646\u06cc \u067e\u0631\u0633\u06cc\u0627\u0631 \u06a9\u06d5 \u0628\u06d5\u0647\u06c6\u06cc \u0628\u06d5\u0631\u0632\u06a9\u0631\u062f\u0646\u06d5\u0648\u06d5\u06cc \u0626\u06d5\u062f\u0627\u06cc \u0628\u0646\u06a9\u06d5\u062f\u0631\u0627\u0648\u06d5\u06cc \u0641\u06d5\u0632\u0627\u06cc\u06cc. \u0626\u06cc\u0646\u062f\u06ce\u06a9\u0633\u06cc \u067e\u06ce\u0634\u0646\u06cc\u0627\u0631\u06a9\u0631\u0627\u0648\u06cc \u06a9\u06d5 \u0644\u06d5 \u0695\u06ce\u06af\u06d5\u06cc \u06a9\u06ce\u0648\u06cc \u062a\u0627\u06cc\u0628\u06d5\u062a\u0645\u06d5\u0646\u062f\u06cc \u06a9\u0627\u0631\u06a9\u0631\u062f\u0646\u06cc \u0648\u06d5\u0631\u06af\u0631\u06d5\u0648\u06d5 \u0647\u06d5\u06b5\u0633\u06d5\u0646\u06af\u06ce\u0646\u062f\u0631\u0627\u0648\u06d5 (\u0647\u06ce\u0644\u06cc ROC-curve) \u0628\u06c6 \u0645\u06c6\u062f\u06ce\u0644\u06cc \u0628\u0627\u0634\u06cc \u0633\u06cc\u0633\u062a\u06d5\u0645\u060c \u0647\u06d5\u0631\u0648\u06d5\u0647\u0627 \u067e\u06ce\u0648\u06d5\u0631\u06d5 \u0626\u0627\u0645\u0627\u0631\u06cc\u06cc\u06d5\u06a9\u0627\u0646\u06cc MSE \u0648 R2."
+        }
+      },
+      {
+        "citingPaper": {
+          "paperId": "945d724b02c1fdb0deb9cd5773aa29f717e81813",
+          "externalIds": {
+            "DOI": "10.3934/mbe.2023914",
+            "CorpusId": 265319723,
+            "PubMed": "38124570"
+          },
+          "title": "Efficient entry point encoding and decoding algorithms on 2D Hilbert space filling curve.",
+          "venue": "Mathematical biosciences and engineering : MBE",
+          "year": 2023,
+          "authors": [
+            {
+              "authorId": "2145679797",
+              "name": "Mengjuan Li"
+            },
+            {
+              "authorId": "2348490944",
+              "name": "Yao Fan"
+            },
+            {
+              "authorId": "2267727613",
+              "name": "Shaowen Sun"
+            },
+            {
+              "authorId": "50493144",
+              "name": "Lianyin Jia"
+            },
+            {
+              "authorId": "2267515021",
+              "name": "Teng Liang"
+            }
+          ],
+          "openAccessPdf": {
+            "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3934/mbe.2023914?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3934/mbe.2023914, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+          },
+          "abstract": "The Hilbert curve is an important method for mapping high-dimensional spatial information into one-dimensional spatial information while preserving the locality in the high-dimensional space. Entry points of a Hilbert curve can be used for image compression, dimensionality reduction, corrupted image detection and many other applications. As far as we know, there is no specific algorithms developed for entry points. To address this issue, in this paper we present an efficient entry point encoding algorithm (EP-HE) and a corresponding decoding algorithm (EP-HD). These two algorithms are efficient by exploiting the m consecutive 0s in the rear part of an entry point. We further found that the outputs of these two algorithms are a certain multiple of a certain bit of s, where s is the starting state of these m levels. Therefore, the results of these m levels can be directly calculated without iteratively encoding and decoding. The experimental results show that these two algorithms outperform their counterparts in terms of processing entry points."
+        }
+      },
+      {
+        "citingPaper": {
+          "paperId": "bd563aaffada778cf8712c8f79080cdad7de34ea",
+          "externalIds": {
+            "DBLP": "journals/ijgi/YaoZLD22",
+            "DOI": "10.3390/ijgi11120621",
+            "CorpusId": 254721148
+          },
+          "title": "A Trajectory Big Data Storage Model Incorporating Partitioning and Spatio-Temporal Multidimensional Hierarchical Organization",
+          "venue": "ISPRS Int. J. Geo Inf.",
+          "year": 2022,
+          "authors": [
+            {
+              "authorId": "2117803205",
+              "name": "Zhixin Yao"
+            },
+            {
+              "authorId": "2107981027",
+              "name": "Jianqin Zhang"
+            },
+            {
+              "authorId": "2196041433",
+              "name": "Taizeng Li"
+            },
+            {
+              "authorId": "2111237565",
+              "name": "Ying Ding"
+            }
+          ],
+          "openAccessPdf": {
+            "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3390/ijgi11120621?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3390/ijgi11120621, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+          },
+          "abstract": "Trajectory big data is suitable for distributed storage retrieval due to its fast update speed and huge data volume, but currently there are problems such as hot data writing, storage skew, high I/O overhead and slow retrieval speed. In order to solve the above problems, this paper proposes a trajectory big data model that incorporates data partitioning and spatio-temporal multi-perspective hierarchical organization. At the spatial level, the model partitions the trajectory data based on the Hilbert curve and combines the pre-partitioning mechanism to solve the problems of hot writing and storage skewing of the distributed database HBase; at the temporal level, the model takes days as the organizational unit, finely encodes them into a minute system and then fuses the data partitioning to build spatio-temporal hybrid encoding to hierarchically organize the trajectory data and solve the problems of efficient storage and retrieval of trajectory data. The experimental results show that the model can effectively improve the storage and retrieval speed of trajectory big data under different orders of magnitude, while ensuring relatively stable writing and query speed, which can provide an efficient data model for trajectory big data mining and analysis."
+        }
+      },
+      {
+        "citingPaper": {
+          "paperId": "a536f00ee26200ed755c1c7a65dadcbb211467a3",
+          "externalIds": {
+            "CorpusId": 267367032
+          },
+          "title": "Improving Performance of Spatial Database Based on Hybrid Machine Learning and Hilbert Curve Data Structure",
+          "venue": "",
+          "year": null,
+          "authors": [],
+          "abstract": null
+        }
+      }
+    ]
+  },
+  "CorpusID:28540964": {
+    "offset": 0,
+    "data": [
+      {
+        "citingPaper": {
+          "paperId": "add6874a977cae18691fc7c047e8b4be45794aab",
+          "externalIds": {
+            "ArXiv": "2603.18781",
+            "CorpusId": 286673679
+          },
+          "title": "SRRM: Improving Recursive Transport Surrogates in the Small-Discrepancy Regime",
+          "venue": "",
+          "year": 2026,
+          "authors": [
+            {
+              "authorId": "2368555532",
+              "name": "Yufei Zhang"
+            },
+            {
+              "authorId": "2301872810",
+              "name": "Tao Wang"
+            },
+            {
+              "authorId": "2362513091",
+              "name": "Jingyi Zhang"
+            }
+          ],
+          "openAccessPdf": {
+            "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.18781, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+          },
+          "abstract": "Recursive partitioning methods provide computationally efficient surrogates for the Wasserstein distance, yet their statistical behavior and their resolution in the small-discrepancy regime remain insufficiently understood. We study Recursive Rank Matching (RRM) as a representative instance of this class under a population-anchored reference. In this setting, we establish consistency and an explicit convergence rate for the anchored empirical RRM under the quadratic cost. We then identify a dominant mismatch mechanism responsible for the loss of resolution in the small-discrepancy regime. Based on this analysis, we introduce Selective Recursive Rank Matching (SRRM), which suppresses the resulting dominant mismatches and yields a higher-fidelity practical surrogate for the Wasserstein distance at moderate additional computational cost."
+        }
+      },
+      {
+        "citingPaper": {
+          "paperId": "0be5788ad0a9d964601a286389b755a78fbc4d6d",
+          "externalIds": {
+            "ArXiv": "2508.21682",
+            "DBLP": "journals/corr/abs-2508-21682",
+            "DOI": "10.48550/arXiv.2508.21682",
+            "CorpusId": 280984952
+          },
+          "title": "Hilbert Forest in the SISAP 2025 Indexing Challenge",
+          "venue": "arXiv.org",
+          "year": 2025,
+          "authors": [
+            {
+              "authorId": "3085587",
+              "name": "Yasunobu Imamura"
+            },
+            {
+              "authorId": "2289714227",
+              "name": "Takeshi Shinohara"
+            },
+            {
+              "authorId": "2057292475",
+              "name": "N. Higuchi"
+            },
+            {
+              "authorId": "2055529499",
+              "name": "Kouichi Hirata"
+            },
+            {
+              "authorId": "1713413",
+              "name": "T. Kuboyama"
+            }
+          ],
+          "openAccessPdf": {
+            "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2508.21682, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+          },
+          "abstract": "We report our participation in the SISAP 2025 Indexing Challenge using a novel indexing technique called the Hilbert forest. The method is based on the fast Hilbert sort algorithm, which efficiently orders high-dimensional points along a Hilbert space-filling curve, and constructs multiple Hilbert trees to support approximate nearest neighbor search. We submitted implementations to both Task 1 (approximate search on the PUBMED23 dataset) and Task 2 (k-nearest neighbor graph construction on the GOOAQ dataset) under the official resource constraints of 16 GB RAM and 8 CPU cores. The Hilbert forest demonstrated competitive performance in Task 1 and achieved the fastest construction time in Task 2 while satisfying the required recall levels. These results highlight the practical effectiveness of Hilbert order-based indexing under strict memory limitations."
+        }
+      },
+      {
+        "citingPaper": {
+          "paperId": "e60f592290c0dd346d378d729903c4d4c65a3131",
+          "externalIds": {
+            "DBLP": "journals/tnn/LiMXZ25",
+            "DOI": "10.1109/TNNLS.2025.3551275",
+            "CorpusId": 278172157,
+            "PubMed": "40261773"
+          },
+          "title": "Efficient Variants of Wasserstein Distance in Hyperbolic Space via Space-Filling Curve Projection",
+          "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+          "year": 2025,
+          "authors": [
+            {
+              "authorId": "2149201574",
+              "name": "Tao Li"
+            },
+            {
+              "authorId": "2275158641",
+              "name": "Cheng Meng"
+            },
+            {
+              "authorId": "2373706001",
+              "name": "Hongteng Xu"
+            },
+            {
+              "authorId": "2297301222",
+              "name": "Jun-Juan Zhu"
+            }
+          ],
+          "openAccessPdf": {
+            "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TNNLS.2025.3551275?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TNNLS.2025.3551275, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+          },
+          "abstract": "Hyperbolic spaces have been considered pervasively for embedding hierarchically structured data in the recent decade. However, there is a lack of studies focusing on efficient distance metrics for comparing probability distributions in hyperbolic spaces. To bridge the gap, we propose a novel metric called the hyperbolic space-filling curve projection Wasserstein (SFW) distance. The idea is to first project two probability distributions onto a space-filling curve to obtain a closed-form coupling between them and then calculate the transport distance between these two distributions in the hyperbolic space accordingly. Theoretically, we show the SFW distance is a proper metric and is well-defined for probability measures with bounded supports. Statistical convergence rates for the proposed estimator are provided as well. Moreover, we propose two variants of the SFW distance based on geodesic and horospherical projections, respectively, to combat the curse-of-dimensionality. Empirical results on synthetic and real-world data indicate that the SFW distance can effectively serve as a surrogate of the popular Wasserstein distance with low complexity."
+        }
+      },
+      {
+        "citingPaper": {
+          "paperId": "790d564f0d868e01ca5f57828a694a1210c5bf90",
+          "externalIds": {
+            "DBLP": "journals/tvcg/ColladoLJJ25",
+            "DOI": "10.1109/TVCG.2025.3562696",
+            "CorpusId": 277960909,
+            "PubMed": "40257869"
+          },
+          "title": "Virtualized Point Cloud Rendering",
+          "venue": "IEEE Transactions on Visualization and Computer Graphics",
+          "year": 2025,
+          "authors": [
+            {
+              "authorId": "2321256",
+              "name": "J. A. Collado"
+            },
+            {
+              "authorId": "2152931252",
+              "name": "Alfonso L\u00f3pez"
+            },
+            {
+              "authorId": "2289894179",
+              "name": "J. M. Jurado"
+            },
+            {
+              "authorId": "2295645213",
+              "name": "Juan-Roberto Jim\u00e9nez"
+            }
+          ],
+          "openAccessPdf": {
+            "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TVCG.2025.3562696?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TVCG.2025.3562696, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+          },
+          "abstract": "Remote sensing technologies, such as LiDAR, produce billions of points that commonly exceed the storage capacity of the GPU, restricting their processing and rendering. Level of detail (LoD) techniques have been widely investigated, but building the LoD structures is also time-consuming. This study proposes a GPU-driven culling system focused on determining the number of points visible in every frame. It can manipulate point clouds of any arbitrary size while maintaining a low memory footprint in both the CPU and GPU. Instead of organizing point clouds into hierarchical data structures, these are split into groups of points sorted using the Hilbert encoding. This alternative alleviates the occurrence of anomalous groups found in Morton curves. Instead of keeping the entire point cloud in the GPU, points are transferred on demand to ensure real-time capability. Accordingly, our solution can manipulate huge point clouds even in commodity hardware with low memory capacities. Moreover, hole filling is implemented to cover the gaps derived from insufficient density and our LoD system. Our proposal was evaluated with point clouds of up to 18 billion points, achieving an average of 80 frames per second (FPS) without perceptible quality loss. Relaxing memory constraints further enhances visual quality while maintaining an interactive frame rate. We assessed our method on real-world data, comparing it against three state-of-the-art methods, demonstrating its ability to handle significantly larger point clouds."
+        }
+      },
+      {
+        "citingPaper": {
+          "paperId": "45f5f6c13b42ac4888a7f6bfd9f9d69ef56b86f7",
+          "externalIds": {
+            "DBLP": "journals/corr/abs-2306-16306",
+            "ArXiv": "2306.16306",
+            "DOI": "10.1109/IROS55552.2023.10341640",
+            "CorpusId": 259274769
+          },
+          "title": "Point2Point: A Framework for Efficient Deep Learning on Hilbert Sorted Point Clouds with Applications in Spatio-Temporal Occupancy Prediction",
+          "venue": "IEEE/RJS International Conference on Intelligent RObots and Systems",
+          "year": 2023,
+          "authors": [
+            {
+              "authorId": "2143360432",
+              "name": "A. Pandhare"
+            }
+          ],
+          "openAccessPdf": {
+            "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2306.16306, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+          },
+          "abstract": "The irregularity and permutation invariance of point cloud data pose challenges for effective learning. Conventional methods for addressing this issue involve converting raw point clouds to intermediate representations such as 3D voxel grids or range images. While such intermediate representations solve the problem of permutation invariance, they can result in significant loss of information. Approaches that do learn on raw point clouds either have trouble in resolving neighborhood relationships between points or are too complicated in their formulation. In this paper, we propose a novel approach to representing point clouds as a locality preserving 1D ordering induced by the Hilbert space-filling curve. We also introduce Point2Point, a neural architecture that can effectively learn on Hilbert-sorted point clouds. We show that Point2Point shows competitive performance on point cloud segmentation and generation tasks. Finally, we show the performance of Point2Point on Spatio-temporal Occupancy prediction from Point clouds."
+        }
+      },
+      {
+        "citingPaper": {
+          "paperId": "108469eeb7a654b736dca17df3ec7b1040d04bd1",
+          "externalIds": {
+            "DBLP": "journals/corr/abs-2205-15059",
+            "ArXiv": "2205.15059",
+            "DOI": "10.1109/TPAMI.2024.3363780",
+            "CorpusId": 249192183,
+            "PubMed": "38329851"
+          },
+          "title": "Hilbert Curve Projection Distance for Distribution Comparison",
+          "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+          "year": 2022,
+          "authors": [
+            {
+              "authorId": "2149201574",
+              "name": "Tao Li"
+            },
+            {
+              "authorId": null,
+              "name": "Cheng Meng"
+            },
+            {
+              "authorId": "1491885364",
+              "name": "Jun Yu"
+            },
+            {
+              "authorId": "2146235527",
+              "name": "Hongteng Xu"
+            }
+          ],
+          "openAccessPdf": {
+            "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2205.15059, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+          },
+          "abstract": "Distribution comparison plays a central role in many machine learning tasks like data classification and generative modeling. In this study, we propose a novel metric, called <italic>Hilbert curve projection (HCP) distance</italic>, to measure the distance between two probability distributions with low complexity. In particular, we first project two high-dimensional probability distributions using Hilbert curve to obtain a coupling between them, and then calculate the transport distance between these two distributions in the original space, according to the coupling. We show that HCP distance is a proper metric and is well-defined for probability measures with bounded supports. Furthermore, we demonstrate that the modified empirical HCP distance with the <inline-formula><tex-math notation=\"LaTeX\">$L_{p}$</tex-math><alternatives><mml:math><mml:msub><mml:mi>L</mml:mi><mml:mi>p</mml:mi></mml:msub></mml:math><inline-graphic xlink:href=\"li-ieq1-3363780.gif\"/></alternatives></inline-formula> cost in the <inline-formula><tex-math notation=\"LaTeX\">$d$</tex-math><alternatives><mml:math><mml:mi>d</mml:mi></mml:math><inline-graphic xlink:href=\"li-ieq2-3363780.gif\"/></alternatives></inline-formula>-dimensional space converges to its population counterpart at a rate of no more than <inline-formula><tex-math notation=\"LaTeX\">$O(n^{-1/2\\max \\lbrace d,p\\rbrace })$</tex-math><alternatives><mml:math><mml:mrow><mml:mi>O</mml:mi><mml:mo>(</mml:mo><mml:msup><mml:mi>n</mml:mi><mml:mrow><mml:mo>-</mml:mo><mml:mn>1</mml:mn><mml:mo>/</mml:mo><mml:mn>2</mml:mn><mml:mo movablelimits=\"true\" form=\"prefix\">max</mml:mo><mml:mo>{</mml:mo><mml:mi>d</mml:mi><mml:mo>,</mml:mo><mml:mi>p</mml:mi><mml:mo>}</mml:mo></mml:mrow></mml:msup><mml:mo>)</mml:mo></mml:mrow></mml:math><inline-graphic xlink:href=\"li-ieq3-3363780.gif\"/></alternatives></inline-formula>. To suppress the curse-of-dimensionality, we also develop two variants of the HCP distance using (learnable) subspace projections. Experiments on both synthetic and real-world data show that our HCP distance works as an effective surrogate of the Wasserstein distance with low complexity and overcomes the drawbacks of the sliced Wasserstein distance."
+        }
+      },
+      {
+        "citingPaper": {
+          "paperId": "ed44dce98efe3d32aa05d86d8feb9c38924f7237",
+          "externalIds": {
+            "DBLP": "conf/icpram/HiguchiISHK19",
+            "MAG": "3002541186",
+            "DOI": "10.1007/978-3-030-40014-9_4",
+            "CorpusId": 210951932
+          },
+          "title": "Annealing by Increasing Resampling",
+          "venue": "International Conference on Pattern Recognition Applications and Methods",
+          "year": 2019,
+          "authors": [
+            {
+              "authorId": "2057292475",
+              "name": "N. Higuchi"
+            },
+            {
+              "authorId": "3085587",
+              "name": "Yasunobu Imamura"
+            },
+            {
+              "authorId": "1739810",
+              "name": "T. Shinohara"
+            },
+            {
+              "authorId": "1707516",
+              "name": "Kouichi Hirata"
+            },
+            {
+              "authorId": "1713413",
+              "name": "T. Kuboyama"
+            }
+          ],
+          "openAccessPdf": {
+            "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-030-40014-9_4?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-030-40014-9_4, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+          },
+          "abstract": null
+        }
+      },
+      {
+        "citingPaper": {
+          "paperId": "c117a4453cff73a69eeb5eba479e15744173079a",
+          "externalIds": {
+            "DBLP": "conf/sisap/KirnerSZ17",
+            "MAG": "2756637424",
+            "DOI": "10.1007/978-3-319-68474-1_12",
+            "CorpusId": 6412527
+          },
+          "title": "Good and Bad Neighborhood Approximations for Outlier Detection Ensembles",
+          "venue": "Similarity Search and Applications",
+          "year": 2017,
+          "authors": [
+            {
+              "authorId": "35144771",
+              "name": "Evelyn Kirner"
+            },
+            {
+              "authorId": "26011531",
+              "name": "Erich Schubert"
+            },
+            {
+              "authorId": "3310376",
+              "name": "Arthur Zimek"
+            }
+          ],
+          "openAccessPdf": {
+            "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-319-68474-1_12?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-319-68474-1_12, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+          },
+          "abstract": null
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,160 @@
+[
+  {
+    "paperId": "108469eeb7a654b736dca17df3ec7b1040d04bd1",
+    "externalIds": {
+      "DBLP": "journals/corr/abs-2205-15059",
+      "ArXiv": "2205.15059",
+      "DOI": "10.1109/TPAMI.2024.3363780",
+      "CorpusId": 249192183,
+      "PubMed": "38329851"
+    },
+    "title": "Hilbert Curve Projection Distance for Distribution Comparison",
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "year": 2022,
+    "openAccessPdf": {
+      "url": "https://arxiv.org/pdf/2205.15059",
+      "status": "GREEN",
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2205.15059, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2149201574",
+        "name": "Tao Li"
+      },
+      {
+        "authorId": null,
+        "name": "Cheng Meng"
+      },
+      {
+        "authorId": "1491885364",
+        "name": "Jun Yu"
+      },
+      {
+        "authorId": "2146235527",
+        "name": "Hongteng Xu"
+      }
+    ],
+    "abstract": "Distribution comparison plays a central role in many machine learning tasks like data classification and generative modeling. In this study, we propose a novel metric, called <italic>Hilbert curve projection (HCP) distance</italic>, to measure the distance between two probability distributions with low complexity. In particular, we first project two high-dimensional probability distributions using Hilbert curve to obtain a coupling between them, and then calculate the transport distance between these two distributions in the original space, according to the coupling. We show that HCP distance is a proper metric and is well-defined for probability measures with bounded supports. Furthermore, we demonstrate that the modified empirical HCP distance with the <inline-formula><tex-math notation=\"LaTeX\">$L_{p}$</tex-math><alternatives><mml:math><mml:msub><mml:mi>L</mml:mi><mml:mi>p</mml:mi></mml:msub></mml:math><inline-graphic xlink:href=\"li-ieq1-3363780.gif\"/></alternatives></inline-formula> cost in the <inline-formula><tex-math notation=\"LaTeX\">$d$</tex-math><alternatives><mml:math><mml:mi>d</mml:mi></mml:math><inline-graphic xlink:href=\"li-ieq2-3363780.gif\"/></alternatives></inline-formula>-dimensional space converges to its population counterpart at a rate of no more than <inline-formula><tex-math notation=\"LaTeX\">$O(n^{-1/2\\max \\lbrace d,p\\rbrace })$</tex-math><alternatives><mml:math><mml:mrow><mml:mi>O</mml:mi><mml:mo>(</mml:mo><mml:msup><mml:mi>n</mml:mi><mml:mrow><mml:mo>-</mml:mo><mml:mn>1</mml:mn><mml:mo>/</mml:mo><mml:mn>2</mml:mn><mml:mo movablelimits=\"true\" form=\"prefix\">max</mml:mo><mml:mo>{</mml:mo><mml:mi>d</mml:mi><mml:mo>,</mml:mo><mml:mi>p</mml:mi><mml:mo>}</mml:mo></mml:mrow></mml:msup><mml:mo>)</mml:mo></mml:mrow></mml:math><inline-graphic xlink:href=\"li-ieq3-3363780.gif\"/></alternatives></inline-formula>. To suppress the curse-of-dimensionality, we also develop two variants of the HCP distance using (learnable) subspace projections. Experiments on both synthetic and real-world data show that our HCP distance works as an effective surrogate of the Wasserstein distance with low complexity and overcomes the drawbacks of the sliced Wasserstein distance."
+  },
+  {
+    "paperId": "945d724b02c1fdb0deb9cd5773aa29f717e81813",
+    "externalIds": {
+      "DOI": "10.3934/mbe.2023914",
+      "CorpusId": 265319723,
+      "PubMed": "38124570"
+    },
+    "title": "Efficient entry point encoding and decoding algorithms on 2D Hilbert space filling curve.",
+    "venue": "Mathematical biosciences and engineering : MBE",
+    "year": 2023,
+    "openAccessPdf": {
+      "url": "https://doi.org/10.3934/mbe.2023914",
+      "status": "GOLD",
+      "license": "CCBY",
+      "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3934/mbe.2023914?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3934/mbe.2023914, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2145679797",
+        "name": "Mengjuan Li"
+      },
+      {
+        "authorId": "2348490944",
+        "name": "Yao Fan"
+      },
+      {
+        "authorId": "2267727613",
+        "name": "Shaowen Sun"
+      },
+      {
+        "authorId": "50493144",
+        "name": "Lianyin Jia"
+      },
+      {
+        "authorId": "2267515021",
+        "name": "Teng Liang"
+      }
+    ],
+    "abstract": "The Hilbert curve is an important method for mapping high-dimensional spatial information into one-dimensional spatial information while preserving the locality in the high-dimensional space. Entry points of a Hilbert curve can be used for image compression, dimensionality reduction, corrupted image detection and many other applications. As far as we know, there is no specific algorithms developed for entry points. To address this issue, in this paper we present an efficient entry point encoding algorithm (EP-HE) and a corresponding decoding algorithm (EP-HD). These two algorithms are efficient by exploiting the m consecutive 0s in the rear part of an entry point. We further found that the outputs of these two algorithms are a certain multiple of a certain bit of s, where s is the starting state of these m levels. Therefore, the results of these m levels can be directly calculated without iteratively encoding and decoding. The experimental results show that these two algorithms outperform their counterparts in terms of processing entry points."
+  },
+  {
+    "paperId": "d154a33edde263f6e7d97dc59e8d400d6ec1e8b3",
+    "externalIds": {
+      "DOI": "10.1049/cje.2020.00.171",
+      "CorpusId": 247444606
+    },
+    "title": "Efficient 3D Hilbert Curve Encoding and Decoding Algorithms",
+    "venue": "Chinese journal of electronics",
+    "year": 2022,
+    "openAccessPdf": {
+      "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1049/cje.2020.00.171",
+      "status": "HYBRID",
+      "license": "CCBYNCSA",
+      "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1049/cje.2020.00.171?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1049/cje.2020.00.171, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "50493144",
+        "name": "Lianyin Jia"
+      },
+      {
+        "authorId": "2158800703",
+        "name": "Binbin Liang"
+      },
+      {
+        "authorId": "2145679797",
+        "name": "Mengjuan Li"
+      },
+      {
+        "authorId": "2144386911",
+        "name": "Yong Liu"
+      },
+      {
+        "authorId": "2109392777",
+        "name": "Yinong Chen"
+      },
+      {
+        "authorId": "8847780",
+        "name": "Jiaman Ding"
+      }
+    ],
+    "abstract": null
+  },
+  {
+    "paperId": "7726a3efc254b826f6b6aa74bc32277e73edea25",
+    "externalIds": {
+      "MAG": "2521936059",
+      "DBLP": "conf/sisap/ImamuraSHK16",
+      "DOI": "10.1007/978-3-319-46759-7_20",
+      "CorpusId": 28540964
+    },
+    "title": "Fast Hilbert Sort Algorithm Without Using Hilbert Indices",
+    "venue": "Similarity Search and Applications",
+    "year": 2016,
+    "openAccessPdf": {
+      "url": "",
+      "status": "CLOSED",
+      "license": null,
+      "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-319-46759-7_20?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-319-46759-7_20, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "3085587",
+        "name": "Yasunobu Imamura"
+      },
+      {
+        "authorId": "1739810",
+        "name": "T. Shinohara"
+      },
+      {
+        "authorId": "1707516",
+        "name": "Kouichi Hirata"
+      },
+      {
+        "authorId": "1713413",
+        "name": "T. Kuboyama"
+      }
+    ],
+    "abstract": null
+  }
+]

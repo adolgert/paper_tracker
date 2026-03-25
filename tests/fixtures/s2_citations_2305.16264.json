@@ -1,0 +1,1095 @@
+{
+  "offset": 0,
+  "next": 20,
+  "data": [
+    {
+      "citingPaper": {
+        "paperId": "ecc0b977b9059c9f06d194e6c1e21405ffdec1c3",
+        "externalIds": {
+          "DBLP": "journals/eswa/WangCZG26",
+          "DOI": "10.1016/j.eswa.2025.130855",
+          "CorpusId": 283914712
+        },
+        "title": "NeuroSym-CoopNet: a multi-agent collaborative model incorporating cognitive coordination and neural-symbolic reasoning",
+        "venue": "Expert systems with applications",
+        "year": 2026,
+        "authors": [
+          {
+            "authorId": "2342161431",
+            "name": "Shengwei Wang"
+          },
+          {
+            "authorId": "2341908020",
+            "name": "Keda Chen"
+          },
+          {
+            "authorId": "2375328963",
+            "name": "Pengjiao Zhao"
+          },
+          {
+            "authorId": "2398966004",
+            "name": "Aobo Guo"
+          }
+        ],
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.eswa.2025.130855?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.eswa.2025.130855, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "abstract": null
+      }
+    },
+    {
+      "citingPaper": {
+        "paperId": "221441f010e2d29473f9987ceb5b529bae6fa251",
+        "externalIds": {
+          "ArXiv": "2603.19149",
+          "CorpusId": 286673591
+        },
+        "title": "Optimal Splitting of Language Models from Mixtures to Specialized Domains",
+        "venue": "",
+        "year": 2026,
+        "authors": [
+          {
+            "authorId": "2324783252",
+            "name": "Skyler Seto"
+          },
+          {
+            "authorId": "1763708",
+            "name": "Pierre Ablin"
+          },
+          {
+            "authorId": "2324570166",
+            "name": "Anastasiia Filippova"
+          },
+          {
+            "authorId": "2266807828",
+            "name": "Jiayu Ye"
+          },
+          {
+            "authorId": "2344089233",
+            "name": "L. B\u00e9thune"
+          },
+          {
+            "authorId": "3493855",
+            "name": "Angelos Katharopoulos"
+          },
+          {
+            "authorId": "2529182",
+            "name": "David Grangier"
+          }
+        ],
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.19149, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "abstract": "Language models achieve impressive performance on a variety of knowledge, language, and reasoning tasks due to the scale and diversity of pretraining data available. The standard training recipe is a two-stage paradigm: pretraining first on the full corpus of data followed by specialization on a subset of high quality, specialized data from the full corpus. In the multi-domain setting, this involves continued pretraining of multiple models on each specialized domain, referred to as split model training. We propose a method for pretraining multiple models independently over a general pretraining corpus, and determining the optimal compute allocation between pretraining and continued pretraining using scaling laws. Our approach accurately predicts the loss of a model of size N with D pretraining and D'specialization tokens, and extrapolates to larger model sizes and number of tokens. Applied to language model training, our approach improves performance consistently across common sense knowledge and reasoning benchmarks across different model sizes and compute budgets."
+      }
+    },
+    {
+      "citingPaper": {
+        "paperId": "8546b1ade756761f056d849753f59cd5ed3d56c3",
+        "externalIds": {
+          "ArXiv": "2603.11510",
+          "CorpusId": 286488883
+        },
+        "title": "Tiny Aya: Bridging Scale and Multilingual Depth",
+        "venue": "",
+        "year": 2026,
+        "authors": [
+          {
+            "authorId": "2333906838",
+            "name": "Alejandro R. Salamanca"
+          },
+          {
+            "authorId": "2366563957",
+            "name": "Diana Abagyan"
+          },
+          {
+            "authorId": "1432838153",
+            "name": "Daniel D'souza"
+          },
+          {
+            "authorId": "2371072350",
+            "name": "Ammar Khairi"
+          },
+          {
+            "authorId": "2423412303",
+            "name": "David Mora"
+          },
+          {
+            "authorId": "2304323459",
+            "name": "Saurabh Dash"
+          },
+          {
+            "authorId": "2283848534",
+            "name": "Viraat Aryabumi"
+          },
+          {
+            "authorId": "2282539256",
+            "name": "Sara Rajaee"
+          },
+          {
+            "authorId": "2193460252",
+            "name": "Mehrnaz Mofakhami"
+          },
+          {
+            "authorId": "90072052",
+            "name": "Ananya Sahu"
+          },
+          {
+            "authorId": "2423412415",
+            "name": "Thomas Euyang"
+          },
+          {
+            "authorId": "1485007506",
+            "name": "B. Prince"
+          },
+          {
+            "authorId": "2303318993",
+            "name": "Madeline Smith"
+          },
+          {
+            "authorId": "2303832658",
+            "name": "Hangyu Lin"
+          },
+          {
+            "authorId": "153563548",
+            "name": "Acyr F. Locatelli"
+          },
+          {
+            "authorId": "2257040307",
+            "name": "Sara Hooker"
+          },
+          {
+            "authorId": "3452584",
+            "name": "Tom Kocmi"
+          },
+          {
+            "authorId": "2334132612",
+            "name": "Aidan Gomez"
+          },
+          {
+            "authorId": "2316486966",
+            "name": "Ivan Zhang"
+          },
+          {
+            "authorId": "2283848746",
+            "name": "Phil Blunsom"
+          },
+          {
+            "authorId": "2303257441",
+            "name": "Nick Frosst"
+          },
+          {
+            "authorId": "145134884",
+            "name": "J. Pineau"
+          },
+          {
+            "authorId": "2445273",
+            "name": "B. Ermi\u015f"
+          },
+          {
+            "authorId": "82290814",
+            "name": "A. Ustun"
+          },
+          {
+            "authorId": "2301581319",
+            "name": "Julia Kreutzer"
+          },
+          {
+            "authorId": "2818759",
+            "name": "Marzieh Fadaee"
+          }
+        ],
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.11510, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "abstract": "Tiny Aya redefines what a small multilingual language model can achieve. Trained on 70 languages and refined through region-aware posttraining, it delivers state-of-the-art in translation quality, strong multilingual understanding, and high-quality target-language generation, all with just 3.35B parameters. The release includes a pretrained foundation model, a globally balanced instruction-tuned variant, and three region-specialized models targeting languages from Africa, South Asia, Europe, Asia-Pacific, and West Asia. This report details the training strategy, data composition, and comprehensive evaluation framework behind Tiny Aya, and presents an alternative scaling path for multilingual AI: one centered on efficiency, balanced performance across languages, and practical deployment."
+      }
+    },
+    {
+      "citingPaper": {
+        "paperId": "af0dc691c370023fc397d8d36f7272c3b3e5df7b",
+        "externalIds": {
+          "ArXiv": "2603.09231",
+          "CorpusId": 286423998
+        },
+        "title": "Cognitively Layered Data Synthesis for Domain Adaptation of LLMs to Space Situational Awareness",
+        "venue": "",
+        "year": 2026,
+        "authors": [
+          {
+            "authorId": "2302529594",
+            "name": "Ling Ding"
+          },
+          {
+            "authorId": "2275799168",
+            "name": "Cheng Wang"
+          },
+          {
+            "authorId": "2404444801",
+            "name": "Danbing Fan"
+          },
+          {
+            "authorId": "2343064010",
+            "name": "Wei Shi"
+          },
+          {
+            "authorId": "2265383225",
+            "name": "Kai Yin"
+          },
+          {
+            "authorId": "2423185610",
+            "name": "Xiaoliang Xue"
+          },
+          {
+            "authorId": "2337198423",
+            "name": "Fan Yang"
+          },
+          {
+            "authorId": "2423039087",
+            "name": "Haiyi Ren"
+          },
+          {
+            "authorId": "2351819381",
+            "name": "Conghui Zhang"
+          }
+        ],
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.09231, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "abstract": "Large language models (LLMs) demonstrate exceptional performance on general-purpose tasks. however, transferring them to complex engineering domains such as space situational awareness (SSA) remains challenging owing to insufficient structural alignment with mission chains, the absence of higher-order cognitive supervision, and poor correspondence between data quality criteria and engineering specifications. The core bottleneck is the construction of high-quality supervised fine-tuning (SFT) datasets. To this end, we propose BD-FDG (Bloom's Taxonomy-based Domain-specific Fine-tuning Data Generation), a framework that addresses incomplete knowledge coverage, shallow cognitive depth, and limited quality controllability through three mechanisms: structured knowledge organization, cognitively layered question modeling, and automated quality control. The framework uses a knowledge tree to ensure structured corpus coverage, designs a question generation scheme spanning nine categories and six cognitive levels from Remember to Create to produce samples with a continuous difficulty gradient, and applies a multidimensional scoring pipeline to enforce domain rigor and consistency. Using BD-FDG, we construct SSA-SFT, a domain dataset of approximately 230K samples, and fine-tune Qwen3-8B to obtain SSA-LLM-8B. Experiments show that SSA-LLM-8B achieves relative BLEU-1 improvements of 144\\% (no-think) and 176\\% (think) on the domain test set and a win rate of 82.21\\% over the baseline in arena comparisons, while largely preserving general benchmark performance (MMLU-Pro, MATH-500). These results validate SFT data construction driven by cognitive layering as an effective paradigm for complex engineering domains and provide a transferable framework for domain-specific LLM adaptation."
+      }
+    },
+    {
+      "citingPaper": {
+        "paperId": "acb718a8659640ac1258d3bd391ddd9f1f2d7251",
+        "externalIds": {
+          "ArXiv": "2603.03276",
+          "CorpusId": 286228476
+        },
+        "title": "Beyond Language Modeling: An Exploration of Multimodal Pretraining",
+        "venue": "",
+        "year": 2026,
+        "authors": [
+          {
+            "authorId": "2382993389",
+            "name": "Shengbang Tong"
+          },
+          {
+            "authorId": "2335871751",
+            "name": "David Fan"
+          },
+          {
+            "authorId": "2384120102",
+            "name": "John Nguyen"
+          },
+          {
+            "authorId": "2383461457",
+            "name": "Ellis Brown"
+          },
+          {
+            "authorId": "2257386929",
+            "name": "Gaoyue Zhou"
+          },
+          {
+            "authorId": "1390481263",
+            "name": "Shengyi Qian"
+          },
+          {
+            "authorId": "2362050040",
+            "name": "Boyang Zheng"
+          },
+          {
+            "authorId": "2292257227",
+            "name": "Th'eophane Vallaeys"
+          },
+          {
+            "authorId": "2383043854",
+            "name": "Junlin Han"
+          },
+          {
+            "authorId": "2308037493",
+            "name": "Rob Fergus"
+          },
+          {
+            "authorId": "26734366",
+            "name": "Naila Murray"
+          },
+          {
+            "authorId": "2320509",
+            "name": "Marjan Ghazvininejad"
+          },
+          {
+            "authorId": "2253417398",
+            "name": "Mike Lewis"
+          },
+          {
+            "authorId": "2289844757",
+            "name": "Nicolas Ballas"
+          },
+          {
+            "authorId": "2346979635",
+            "name": "Amir Bar"
+          },
+          {
+            "authorId": "2298274880",
+            "name": "Michael Rabbat"
+          },
+          {
+            "authorId": "2292257279",
+            "name": "Jakob Verbeek"
+          },
+          {
+            "authorId": "2256736753",
+            "name": "Luke S. Zettlemoyer"
+          },
+          {
+            "authorId": "2266467601",
+            "name": "Koustuv Sinha"
+          },
+          {
+            "authorId": "2265899558",
+            "name": "Yann LeCun"
+          },
+          {
+            "authorId": "2249884026",
+            "name": "Saining Xie"
+          }
+        ],
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.03276, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "abstract": "The visual world offers a critical axis for advancing foundation models beyond language. Despite growing interest in this direction, the design space for native multimodal models remains opaque. We provide empirical clarity through controlled, from-scratch pretraining experiments, isolating the factors that govern multimodal pretraining without interference from language pretraining. We adopt the Transfusion framework, using next-token prediction for language and diffusion for vision, to train on diverse data including text, video, image-text pairs, and even action-conditioned video. Our experiments yield four key insights: (i) Representation Autoencoder (RAE) provides an optimal unified visual representation by excelling at both visual understanding and generation; (ii) visual and language data are complementary and yield synergy for downstream capabilities; (iii) unified multimodal pretraining leads naturally to world modeling, with capabilities emerging from general training; and (iv) Mixture-of-Experts (MoE) enables efficient and effective multimodal scaling while naturally inducing modality specialization. Through IsoFLOP analysis, we compute scaling laws for both modalities and uncover a scaling asymmetry: vision is significantly more data-hungry than language. We demonstrate that the MoE architecture harmonizes this scaling asymmetry by providing the high model capacity required by language while accommodating the data-intensive nature of vision, paving the way for truly unified multimodal models."
+      }
+    },
+    {
+      "citingPaper": {
+        "paperId": "97740c35408157bbe9401fa0510bea2d5944ac35",
+        "externalIds": {
+          "ArXiv": "2603.03505",
+          "CorpusId": 286238831
+        },
+        "title": "PhyPrompt: RL-based Prompt Refinement for Physically Plausible Text-to-Video Generation",
+        "venue": "",
+        "year": 2026,
+        "authors": [
+          {
+            "authorId": "2383208246",
+            "name": "Shang Wu"
+          },
+          {
+            "authorId": "2266835814",
+            "name": "Chenwei Xu"
+          },
+          {
+            "authorId": "2039921875",
+            "name": "Zhuofan Xia"
+          },
+          {
+            "authorId": "2277230783",
+            "name": "Weijian Li"
+          },
+          {
+            "authorId": "2326704957",
+            "name": "Lie Lu"
+          },
+          {
+            "authorId": "8394636",
+            "name": "Pranav Maneriker"
+          },
+          {
+            "authorId": "2401266319",
+            "name": "Fan Du"
+          },
+          {
+            "authorId": "2293854289",
+            "name": "Manling Li"
+          },
+          {
+            "authorId": "2375132856",
+            "name": "Han Liu"
+          }
+        ],
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.03505, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "abstract": "State-of-the-art text-to-video (T2V) generators frequently violate physical laws despite high visual quality. We show this stems from insufficient physical constraints in prompts rather than model limitations: manually adding physics details reliably produces physically plausible videos, but requires expertise and does not scale. We present PhyPrompt, a two-stage reinforcement learning framework that automatically refines prompts for physically realistic generation. First, we fine-tune a large language model on a physics-focused Chain-of-Thought dataset to integrate principles like object motion and force interactions while preserving user intent. Second, we apply Group Relative Policy Optimization with a dynamic reward curriculum that initially prioritizes semantic fidelity, then progressively shifts toward physical commonsense. This curriculum achieves synergistic optimization: PhyPrompt-7B reaches 40.8\\% joint success on VideoPhy2 (8.6pp gain), improving physical commonsense by 11pp (55.8\\% to 66.8\\%) while simultaneously increasing semantic adherence by 4.4pp (43.4\\% to 47.8\\%). Remarkably, our curriculum exceeds single-objective training on both metrics, demonstrating compositional prompt discovery beyond conventional multi-objective trade-offs. PhyPrompt outperforms GPT-4o (+3.8\\% joint) and DeepSeek-V3 (+2.2\\%, 100$\\times$ larger) using only 7B parameters. The approach transfers zero-shot across diverse T2V architectures (Lavie, VideoCrafter2, CogVideoX-5B) with up to 16.8\\% improvement, establishing that domain-specialized reinforcement learning with compositional curricula surpasses general-purpose scaling for physics-aware generation."
+      }
+    },
+    {
+      "citingPaper": {
+        "paperId": "cdd790565ba46ff82717b1ee7c773d78b27f7e24",
+        "externalIds": {
+          "ArXiv": "2603.03508",
+          "CorpusId": 286239015
+        },
+        "title": "Raising Bars, Not Parameters: LilMoo Compact Language Model for Hindi",
+        "venue": "",
+        "year": 2026,
+        "authors": [
+          {
+            "authorId": "2281826857",
+            "name": "Shiza Fatimah"
+          },
+          {
+            "authorId": "2281827893",
+            "name": "Aniket Sen"
+          },
+          {
+            "authorId": "2281831530",
+            "name": "Sophia Falk"
+          },
+          {
+            "authorId": "2350752079",
+            "name": "Florian Mai"
+          },
+          {
+            "authorId": "2322003062",
+            "name": "Lucie Flek"
+          },
+          {
+            "authorId": "2316636776",
+            "name": "Nicholas Kluge Corr\u00eaa"
+          }
+        ],
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.03508, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "abstract": "The dominance of large multilingual foundation models has widened linguistic inequalities in Natural Language Processing (NLP), often leaving low-resource languages underrepresented. This paper introduces LilMoo, a 0.6-billion-parameter Hindi language model trained entirely from scratch to address this gap. Unlike prior Hindi models that rely on continual pretraining from opaque multilingual foundations, LilMoo is developed through a fully transparent and reproducible pipeline optimized for limited compute environments. We construct a high-quality Hindi corpus (GigaLekh) filtered through both heuristic and learned (LLM-as-a-judge) methods, complemented by bilingual augmentation with curated English data. Using this dataset, we explore various training recipes for small-scale language models. Across comprehensive evaluation suites, LilMoo consistently outperforms comparably sized multilingual baselines such as Qwen2.5-0.5B and Qwen3-0.6B, demonstrating that well-designed language-specific pretraining can rival large multilingual models at the sub-billion-parameter range."
+      }
+    },
+    {
+      "citingPaper": {
+        "paperId": "e00a70991805a18bd2d0ddeb1db9a43313bece8b",
+        "externalIds": {
+          "ArXiv": "2603.15644",
+          "CorpusId": 286579787
+        },
+        "title": "Tokenization Tradeoffs in Structured EHR Foundation Models",
+        "venue": "",
+        "year": 2026,
+        "authors": [
+          {
+            "authorId": "2332527237",
+            "name": "L. Guo"
+          },
+          {
+            "authorId": "2332329266",
+            "name": "S. Arciniegas"
+          },
+          {
+            "authorId": "2300331656",
+            "name": "Joseph Lee"
+          },
+          {
+            "authorId": "2309175575",
+            "name": "A. P. Yan"
+          },
+          {
+            "authorId": "2192993677",
+            "name": "G. Tomlinson"
+          },
+          {
+            "authorId": "2273861213",
+            "name": "J. Fries"
+          },
+          {
+            "authorId": "2332331908",
+            "name": "Lillian Sung"
+          }
+        ],
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.15644, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "abstract": "Foundation models for structured electronic health records (EHRs) are pretrained on longitudinal sequences of timestamped clinical events to learn adaptable patient representations. Tokenization -- how these timelines are converted into discrete model inputs -- determines what information is preserved, how efficiently it is encoded, and which relationships must be learned versus precomputed. Yet the impact of tokenization design choices on downstream performance and computational efficiency remains largely unexplored. Here, we pretrained a transformer on pediatric EHR data under a factorial design, varying tokenization along event encoding, time encoding, and workflow annotation. We evaluated area-under-the-receiver-operating-characteristic curve across 74 clinical prediction tasks. Joint event encoding and positional time encoding outperformed their alternatives (73/74 and 71/74 tasks) while requiring 39.5% and 9.6% fewer pretraining floating-point operations, respectively. Targeted ablations traced the joint encoding advantage to local binding efficiency, that is, code-attribute pairs are combined into single tokens, rather than split across tokens that the model must learn to associate during pretraining. External evaluation on an adult intensive care unit cohort demonstrated that this advantage generalizes despite substantial vocabulary mismatch, while temporal and workflow effects remain institution-specific. These results establish tokenization as a tractable lever for improving both the performance and efficiency of EHR foundation models."
+      }
+    },
+    {
+      "citingPaper": {
+        "paperId": "feb2746a8da20c647a56a37f6f7e466f948adb76",
+        "externalIds": {
+          "ArXiv": "2603.02091",
+          "CorpusId": 286224508
+        },
+        "title": "Learning from Synthetic Data Improves Multi-hop Reasoning",
+        "venue": "",
+        "year": 2026,
+        "authors": [
+          {
+            "authorId": "150906688",
+            "name": "Anmol Kabra"
+          },
+          {
+            "authorId": "2391480514",
+            "name": "Yi Yin"
+          },
+          {
+            "authorId": "2347536598",
+            "name": "Albert Gong"
+          },
+          {
+            "authorId": "2347539034",
+            "name": "Kamil.e Stankevivciut.e"
+          },
+          {
+            "authorId": "2361488133",
+            "name": "Dongyoung Go"
+          },
+          {
+            "authorId": "2347708445",
+            "name": "Johann Lee"
+          },
+          {
+            "authorId": "2265578504",
+            "name": "Katie Z Luo"
+          },
+          {
+            "authorId": "2310338395",
+            "name": "Carla P. Gomes"
+          },
+          {
+            "authorId": "2265955693",
+            "name": "Kilian Q. Weinberger"
+          }
+        ],
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.02091, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "abstract": "Reinforcement Learning (RL) has been shown to significantly boost reasoning capabilities of large language models (LLMs) in math, coding, and multi-hop reasoning tasks. However, RL fine-tuning requires abundant high-quality verifiable data, often sourced from human annotations, generated from frontier LLMs, or scored by LLM-based verifiers. All three have considerable limitations: human-annotated datasets are small and expensive to curate, LLM-generated data is hallucination-prone and costly, and LLM-based verifiers are inaccurate and slow. In this work, we investigate a cheaper alternative: RL fine-tuning on rule-generated synthetic data for multi-hop reasoning tasks. We discover that LLMs fine-tuned on synthetic data perform significantly better on popular real-world question-answering benchmarks, despite the synthetic data containing only fictional knowledge. On stratifying performance by question difficulty, we find that synthetic data teaches LLMs to compose knowledge -- a fundamental and generalizable reasoning skill. Our work highlights rule-generated synthetic reasoning data as a free and scalable resource to improve LLM reasoning capabilities."
+      }
+    },
+    {
+      "citingPaper": {
+        "paperId": "39612acb4287a6b14c63cf4501880a1fb67f0c7c",
+        "externalIds": {
+          "DOI": "10.1002/cae.70176",
+          "CorpusId": 286754949
+        },
+        "title": "Fine\u2010Tuning Lightweight LLMs With Human\u2010Curated Data on Electrical Circuit Fundamentals for E\u2010Learning",
+        "venue": "Computer Applications in Engineering Education",
+        "year": 2026,
+        "authors": [
+          {
+            "authorId": "2146623844",
+            "name": "Andr\u00e9 Rocha"
+          },
+          {
+            "authorId": "2345878955",
+            "name": "Jo\u00e3o Ferreira"
+          },
+          {
+            "authorId": "2297332212",
+            "name": "Paulo Oliveira"
+          },
+          {
+            "authorId": "2065912932",
+            "name": "M\u00e1rio Alves"
+          },
+          {
+            "authorId": "2167218106",
+            "name": "Armando Sousa"
+          }
+        ],
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1002/cae.70176?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/cae.70176, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "abstract": "\n This study examines whether Parameter\u2010Efficient Fine\u2010Tuning (PEFT) of lightweight, free, and open\u2010licensed Large Language Models (LLMs) can yield tutoring assistants for introductory circuit analysis methods, while fitting the students' needs. We analyzed 260 Electrical and Computer Engineering (ECE) exam responses to classify and quantify frequent students' mistakes when applying the Loop Current Method (LCM). Only 28.5% solved the target problem without error, and most difficulties were conceptual (e.g., miscounting the number of independent Kirchhoff's Voltage Law (KVL) equations). Driven by this taxonomy, we assembled official course materials and curated a bilingual (Portuguese\u2013English) pedagogical dataset. Using GTP\u20104o for distillation, we generated question\u2010answer (QA) pairs for fine\u2010tuning smaller models (Meta Llama 3.2 1B and 3.1 8B), via Quantized Low\u2010Rank Adaptation (QLoRA) on a single commodity GPU, with an end\u2010to\u2010end pipeline completing in under 7\u2009min. A blind study involving 77 first\u2010year ECE students evaluated responses to (never seen) questions from both our tuned models and GPT\u20104.5, rating correctness, clarity, educational value, task coverage, and style. The 8B model scored within one point (5\u2010point Likert) of GPT\u20104.5 model and both 1B and 8B were consistently preferred over untuned baseline versions for clarity and task coverage. As a complementary cross\u2010check, 12 higher education senior professors independently evaluated model responses, largely corroborating the student\u2010based rankings. These results provide evidence that carefully curated documents introducing electrical circuit theory, combined with smaller models optimized with PEFT, namely QLoRA, can be used in the construction of a always\u2010available tutoring application. The proposed system features modest cost, runs on consumer\u2010grade hardware, and paves the way for deployable front\u2010end applications that do not involve possibly expensive, resource\u2010hungry, remote machines."
+      }
+    },
+    {
+      "citingPaper": {
+        "paperId": "0712ecdd042d258ef049ce838494b04d9c4728cd",
+        "externalIds": {
+          "ArXiv": "2602.23784",
+          "CorpusId": 286171577
+        },
+        "title": "TradeFM: A Generative Foundation Model for Trade-flow and Market Microstructure",
+        "venue": "",
+        "year": 2026,
+        "authors": [
+          {
+            "authorId": "2320808005",
+            "name": "Maxime Kawawa-Beaudan"
+          },
+          {
+            "authorId": "46753156",
+            "name": "Srijan Sood"
+          },
+          {
+            "authorId": "2052395933",
+            "name": "Kassiani Papasotiriou"
+          },
+          {
+            "authorId": "2251705527",
+            "name": "Daniel Borrajo"
+          },
+          {
+            "authorId": "2346113190",
+            "name": "Manuela Veloso"
+          }
+        ],
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2602.23784, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "abstract": "Foundation models have transformed domains from language to genomics by learning general-purpose representations from large-scale, heterogeneous data. We introduce TradeFM, a 524M-parameter generative Transformer that brings this paradigm to market microstructure, learning directly from billions of trade events across>9K equities. To enable cross-asset generalization, we develop scale-invariant features and a universal tokenization scheme that map the heterogeneous, multi-modal event stream of order flow into a unified discrete sequence -- eliminating asset-specific calibration. Integrated with a deterministic market simulator, TradeFM-generated rollouts reproduce key stylized facts of financial returns, including heavy tails, volatility clustering, and absence of return autocorrelation. Quantitatively, TradeFM achieves 2-3x lower distributional error than Compound Hawkes baselines and generalizes zero-shot to geographically out-of-distribution APAC markets with moderate perplexity degradation. Together, these results suggest that scale-invariant trade representations capture transferable structure in market microstructure, opening a path toward synthetic data generation, stress testing, and learning-based trading agents."
+      }
+    },
+    {
+      "citingPaper": {
+        "paperId": "aef0d84ac46f451d8083a7ae7bbafdbdfdad97ca",
+        "externalIds": {
+          "ArXiv": "2602.22617",
+          "CorpusId": 286082431
+        },
+        "title": "Semantic Tube Prediction: Beating LLM Data Efficiency with JEPA",
+        "venue": "",
+        "year": 2026,
+        "authors": [
+          {
+            "authorId": "2266291500",
+            "name": "Hai Huang"
+          },
+          {
+            "authorId": "2265899558",
+            "name": "Yann LeCun"
+          },
+          {
+            "authorId": "2277741253",
+            "name": "Randall Balestriero"
+          }
+        ],
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2602.22617, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "abstract": "Large Language Models (LLMs) obey consistent scaling laws -- empirical power-law fits that predict how loss decreases with compute, data, and parameters. While predictive, these laws are descriptive rather than prescriptive: they characterize typical training, not optimal training. Surprisingly few works have successfully challenged the data-efficiency bounds implied by these laws -- which is our primary focus. To that end, we introduce the Geodesic Hypothesis, positing that token sequences trace geodesics on a smooth semantic manifold and are therefore locally linear. Building on this principle, we propose a novel Semantic Tube Prediction (STP) task, a JEPA-style regularizer that confines hidden-state trajectories to a tubular neighborhood of the geodesic. STP generalizes JEPA to language without requiring explicit multi-view augmentations. We show this constraint improves signal-to-noise ratio, and consequently preserves diversity by preventing trajectory collisions during inference. Empirically, STP allows LLMs to match baseline accuracy with 16$\\times$ less training data on the NL-RX-SYNTH dataset, directly violating the data term of Chinchilla-style scaling laws and demonstrating that principled geometric priors can surpass brute-force scaling. Code is available at https://github.com/galilai-group/llm-jepa#stp."
+      }
+    },
+    {
+      "citingPaper": {
+        "paperId": "b58b05e745044e0c22ca579b53f2f00e258f6640",
+        "externalIds": {
+          "ArXiv": "2602.21472",
+          "CorpusId": 286010841
+        },
+        "title": "The Design Space of Tri-Modal Masked Diffusion Models",
+        "venue": "",
+        "year": 2026,
+        "authors": [
+          {
+            "authorId": "2344089233",
+            "name": "L. B\u00e9thune"
+          },
+          {
+            "authorId": "2397615633",
+            "name": "V. Turrisi"
+          },
+          {
+            "authorId": "112902445",
+            "name": "Bruno Mlodozeniec"
+          },
+          {
+            "authorId": "117849477",
+            "name": "Pau Rodr\u00edguez L\u00f3pez"
+          },
+          {
+            "authorId": "3451724",
+            "name": "Lokesh Boominathan"
+          },
+          {
+            "authorId": "29769330",
+            "name": "Nikhil Bhendawade"
+          },
+          {
+            "authorId": "2156931799",
+            "name": "Amitis Shidani"
+          },
+          {
+            "authorId": "2277087",
+            "name": "Joris Pelemans"
+          },
+          {
+            "authorId": "1689656957",
+            "name": "Theo X. Olausson"
+          },
+          {
+            "authorId": "88844399",
+            "name": "Devon Hjelm"
+          },
+          {
+            "authorId": "2068109013",
+            "name": "Paul Dixon"
+          },
+          {
+            "authorId": "144903711",
+            "name": "Jo\u00e3o Monteiro"
+          },
+          {
+            "authorId": "1763708",
+            "name": "Pierre Ablin"
+          },
+          {
+            "authorId": "1712261340",
+            "name": "Vishnu Banna"
+          },
+          {
+            "authorId": "51321151",
+            "name": "Arno Blaas"
+          },
+          {
+            "authorId": "143845640",
+            "name": "Nick Henderson"
+          },
+          {
+            "authorId": "2218112116",
+            "name": "K. Noriy"
+          },
+          {
+            "authorId": "2290484744",
+            "name": "D. Busbridge"
+          },
+          {
+            "authorId": "2354560212",
+            "name": "Joshua M. Susskind"
+          },
+          {
+            "authorId": "2258552804",
+            "name": "Marco Cuturi"
+          },
+          {
+            "authorId": "89150982",
+            "name": "I. Belousova"
+          },
+          {
+            "authorId": "1753336",
+            "name": "L. Zappella"
+          },
+          {
+            "authorId": "51138986",
+            "name": "Russ Webb"
+          },
+          {
+            "authorId": "16092809",
+            "name": "Jason Ramapuram"
+          }
+        ],
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2602.21472, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "abstract": "Discrete diffusion models have emerged as strong alternatives to autoregressive language models, with recent work initializing and fine-tuning a base unimodal model for bimodal generation. Diverging from previous approaches, we introduce the first tri-modal masked diffusion model pretrained from scratch on text, image-text, and audio-text data. We systematically analyze multimodal scaling laws, modality mixing ratios, noise schedules, and batch-size effects, and we provide optimized inference sampling defaults. Our batch-size analysis yields a novel stochastic differential equation (SDE)-based reparameterization that eliminates the need for tuning the optimal batch size as reported in recent work. This reparameterization decouples the physical batch size, often chosen based on compute constraints (GPU saturation, FLOP efficiency, wall-clock time), from the logical batch size, chosen to balance gradient variance during stochastic optimization. Finally, we pretrain a preliminary 3B-parameter tri-modal model on 6.4T tokens, demonstrating the capabilities of a unified design and achieving strong results in text generation, text-to-image tasks, and text-to-speech tasks. Our work represents the largest-scale systematic open study of multimodal discrete diffusion models conducted to date, providing insights into scaling behaviors across multiple modalities."
+      }
+    },
+    {
+      "citingPaper": {
+        "paperId": "03d5df97e2302b5f31bda39df350accac244a40d",
+        "externalIds": {
+          "ArXiv": "2602.16687",
+          "CorpusId": 285725900
+        },
+        "title": "Scaling Open Discrete Audio Foundation Models with Interleaved Semantic, Acoustic, and Text Tokens",
+        "venue": "",
+        "year": 2026,
+        "authors": [
+          {
+            "authorId": "2330598010",
+            "name": "Potsawee Manakul"
+          },
+          {
+            "authorId": "2373029619",
+            "name": "Woody Haosheng Gan"
+          },
+          {
+            "authorId": "151105659",
+            "name": "Martijn Bartelds"
+          },
+          {
+            "authorId": "2321755791",
+            "name": "Guangzhi Sun"
+          },
+          {
+            "authorId": "46552910",
+            "name": "William B. Held"
+          },
+          {
+            "authorId": "2254124348",
+            "name": "Diyi Yang"
+          }
+        ],
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2602.16687, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "abstract": "Current audio language models are predominantly text-first, either extending pre-trained text LLM backbones or relying on semantic-only audio tokens, limiting general audio modeling. This paper presents a systematic empirical study of native audio foundation models that apply next-token prediction to audio at scale, jointly modeling semantic content, acoustic details, and text to support both general audio generation and cross-modal capabilities. We provide comprehensive empirical insights for building such models: (1) We systematically investigate design choices -- data sources, text mixture ratios, and token composition -- establishing a validated training recipe. (2) We conduct the first scaling law study for discrete audio models via IsoFLOP analysis on 64 models spanning $3{\\times}10^{18}$ to $3{\\times}10^{20}$ FLOPs, finding that optimal data grows 1.6$\\times$ faster than optimal model size. (3) We apply these lessons to train SODA (Scaling Open Discrete Audio), a suite of models from 135M to 4B parameters on 500B tokens, comparing against our scaling predictions and existing models. SODA serves as a flexible backbone for diverse audio/text tasks -- we demonstrate this by fine-tuning for voice-preserving speech-to-speech translation, using the same unified architecture."
+      }
+    },
+    {
+      "citingPaper": {
+        "paperId": "cdc4d74aa4232bc04281242e9f4e4afd8b9449a3",
+        "externalIds": {
+          "ArXiv": "2602.15781",
+          "CorpusId": 285659491
+        },
+        "title": "Neural Scaling Laws for Boosted Jet Tagging",
+        "venue": "",
+        "year": 2026,
+        "authors": [
+          {
+            "authorId": "2281032920",
+            "name": "M. Vigl"
+          },
+          {
+            "authorId": "2366357194",
+            "name": "Nicole Hartman"
+          },
+          {
+            "authorId": "2260340853",
+            "name": "Michael Kagan"
+          },
+          {
+            "authorId": "2366354457",
+            "name": "Lukas Heinrich"
+          }
+        ],
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2602.15781, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "abstract": "The success of Large Language Models (LLMs) has established that scaling compute, through joint increases in model capacity and dataset size, is the primary driver of performance in modern machine learning. While machine learning has long been an integral component of High Energy Physics (HEP) data analysis workflows, the compute used to train state-of-the-art HEP models remains orders of magnitude below that of industry foundation models. With scaling laws only beginning to be studied in the field, we investigate neural scaling laws for boosted jet classification using the public JetClass dataset. We derive compute optimal scaling laws and identify an effective performance limit that can be consistently approached through increased compute. We study how data repetition, common in HEP where simulation is expensive, modifies the scaling yielding a quantifiable effective dataset size gain. We then study how the scaling coefficients and asymptotic performance limits vary with the choice of input features and particle multiplicity, demonstrating that increased compute reliably drives performance toward an asymptotic limit, and that more expressive, lower-level features can raise the performance limit and improve results at fixed dataset size."
+      }
+    },
+    {
+      "citingPaper": {
+        "paperId": "7334d9805db94c01c76d6de1dbfb3a88be9a5ff6",
+        "externalIds": {
+          "ArXiv": "2602.15253",
+          "CorpusId": 285659489
+        },
+        "title": "Scaling Laws for Masked-Reconstruction Transformers on Single-Cell Transcriptomics",
+        "venue": "",
+        "year": 2026,
+        "authors": [
+          {
+            "authorId": "90532493",
+            "name": "Ihor Kendiukhov"
+          }
+        ],
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2602.15253, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "abstract": "Neural scaling laws -- power-law relationships between loss, model size, and data -- have been extensively documented for language and vision transformers, yet their existence in single-cell genomics remains largely unexplored. We present the first systematic study of scaling behaviour for masked-reconstruction transformers trained on single-cell RNA sequencing (scRNA-seq) data. Using expression profiles from the CELLxGENE Census, we construct two experimental regimes: a data-rich regime (512 highly variable genes, 200,000 cells) and a data-limited regime (1,024 genes, 10,000 cells). Across seven model sizes spanning three orders of magnitude in parameter count (533 to 3.4 x 10^8 parameters), we fit the parametric scaling law to validation mean squared error (MSE). The data-rich regime exhibits clear power-law scaling with an irreducible loss floor of c ~ 1.44, while the data-limited regime shows negligible scaling, indicating that model capacity is not the binding constraint when data are scarce. These results establish that scaling laws analogous to those observed in natural language processing do emerge in single-cell transcriptomics when sufficient data are available, and they identify the data-to-parameter ratio as a critical determinant of scaling behaviour. A preliminary conversion of the data-rich asymptotic floor to information-theoretic units yields an estimate of approximately 2.30 bits of entropy per masked gene position. We discuss implications for the design of single-cell foundation models and outline the additional measurements needed to refine this entropy estimate."
+      }
+    },
+    {
+      "citingPaper": {
+        "paperId": "dda21fd904eb6ece522d80bdce8ce3e12108b9e0",
+        "externalIds": {
+          "ArXiv": "2602.14208",
+          "CorpusId": 285615147
+        },
+        "title": "Fast Catch-Up, Late Switching: Optimal Batch Size Scheduling via Functional Scaling Laws",
+        "venue": "",
+        "year": 2026,
+        "authors": [
+          {
+            "authorId": "2304359240",
+            "name": "Jinbo Wang"
+          },
+          {
+            "authorId": "2381875221",
+            "name": "Binghui Li"
+          },
+          {
+            "authorId": "2324838677",
+            "name": "Zhanpeng Zhou"
+          },
+          {
+            "authorId": "2249764809",
+            "name": "Mingze Wang"
+          },
+          {
+            "authorId": "2391725801",
+            "name": "Yuxuan Sun"
+          },
+          {
+            "authorId": "2390434066",
+            "name": "Jiaqi Zhang"
+          },
+          {
+            "authorId": "2362867311",
+            "name": "Xunliang Cai"
+          },
+          {
+            "authorId": "2381943988",
+            "name": "Lei Wu"
+          }
+        ],
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2602.14208, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "abstract": "Batch size scheduling (BSS) plays a critical role in large-scale deep learning training, influencing both optimization dynamics and computational efficiency. Yet, its theoretical foundations remain poorly understood. In this work, we show that the functional scaling law (FSL) framework introduced in Li et al. (2025a) provides a principled lens for analyzing BSS. Specifically, we characterize the optimal BSS under a fixed data budget and show that its structure depends sharply on task difficulty. For easy tasks, optimal schedules keep increasing batch size throughout. In contrast, for hard tasks, the optimal schedule maintains small batch sizes for most of training and switches to large batches only in a late stage. To explain the emergence of late switching, we uncover a dynamical mechanism -- the fast catch-up effect -- which also manifests in large language model (LLM) pretraining. After switching from small to large batches, the loss rapidly aligns with the constant large-batch trajectory. Using FSL, we show that this effect stems from rapid forgetting of accumulated gradient noise, with the catch-up speed determined by task difficulty. Crucially, this effect implies that large batches can be safely deferred to late training without sacrificing performance, while substantially reducing data consumption. Finally, extensive LLM pretraining experiments -- covering both Dense and MoE architectures with up to 1.1B parameters and 1T tokens -- validate our theoretical predictions. Across all settings, late-switch schedules consistently outperform constant-batch and early-switch baselines."
+      }
+    },
+    {
+      "citingPaper": {
+        "paperId": "c334b50ea68b42844a02f5b198aa67a43760f0cb",
+        "externalIds": {
+          "ArXiv": "2602.08220",
+          "CorpusId": 285451632
+        },
+        "title": "Pretraining with Token-Level Adaptive Latent Chain-of-Thought",
+        "venue": "",
+        "year": 2026,
+        "authors": [
+          {
+            "authorId": "2272843041",
+            "name": "Boyi Zeng"
+          },
+          {
+            "authorId": "2153968340",
+            "name": "Yiqing Hao"
+          },
+          {
+            "authorId": "2363741783",
+            "name": "H. Li"
+          },
+          {
+            "authorId": "2363672366",
+            "name": "Shixiang Song"
+          },
+          {
+            "authorId": "2394989050",
+            "name": "Fei Song"
+          },
+          {
+            "authorId": "2269012647",
+            "name": "Z. Wang"
+          },
+          {
+            "authorId": "2257132447",
+            "name": "Siyuan Huang"
+          },
+          {
+            "authorId": "2325208773",
+            "name": "Yi Xu"
+          },
+          {
+            "authorId": "2165399443",
+            "name": "Ziwei He"
+          },
+          {
+            "authorId": "2363687606",
+            "name": "Xinbing Wang"
+          },
+          {
+            "authorId": "2257801558",
+            "name": "Zhouhan Lin"
+          }
+        ],
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2602.08220, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "abstract": "Scaling large language models by increasing parameters and training data is increasingly constrained by limited high-quality corpora and rising communication costs. This work explores an alternative axis: increasing per-token computation without expanding parameters, by internalizing latent Chain-of-Thought (CoT) into pretraining. We propose Pretraining with Token-Level Adaptive Latent CoT (adaptive latent CoT), where the model generates a variable-length latent CoT trajectory before emitting each token -- allocating longer trajectories to difficult tokens and shorter (or even zero) trajectories to easy ones. Importantly, this behavior emerges naturally from one-stage pretraining on general text and reduces computation in both training and inference via token-wise adaptive halting. Experiments with Llama architectures show that adaptive latent CoT consistently improves language modeling perplexity and broad downstream accuracy, even with fewer training FLOPs than prior recurrent baselines."
+      }
+    },
+    {
+      "citingPaper": {
+        "paperId": "5624c82014fd65cf8719a705642259ae5662bc00",
+        "externalIds": {
+          "ArXiv": "2602.07298",
+          "CorpusId": 285452580
+        },
+        "title": "Principled Synthetic Data Enables the First Scaling Laws for LLMs in Recommendation",
+        "venue": "",
+        "year": 2026,
+        "authors": [
+          {
+            "authorId": "2354508882",
+            "name": "Benyu Zhang"
+          },
+          {
+            "authorId": "2355271092",
+            "name": "Qiang Zhang"
+          },
+          {
+            "authorId": "2384117676",
+            "name": "Jianpeng Cheng"
+          },
+          {
+            "authorId": "2384158274",
+            "name": "Hong-you Chen"
+          },
+          {
+            "authorId": "2387206789",
+            "name": "Qifei Wang"
+          },
+          {
+            "authorId": "2342204322",
+            "name": "Wei Sun"
+          },
+          {
+            "authorId": "2153700377",
+            "name": "Shen Li"
+          },
+          {
+            "authorId": "2382886928",
+            "name": "Jia Li"
+          },
+          {
+            "authorId": "2273555337",
+            "name": "Jiahao Wu"
+          },
+          {
+            "authorId": "2384864888",
+            "name": "Xiangjun Fan"
+          },
+          {
+            "authorId": "2353205505",
+            "name": "Hong Yan"
+          }
+        ],
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2602.07298, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "abstract": "Large Language Models (LLMs) represent a promising frontier for recommender systems, yet their development has been impeded by the absence of predictable scaling laws, which are crucial for guiding research and optimizing resource allocation. We hypothesize that this may be attributed to the inherent noise, bias, and incompleteness of raw user interaction data in prior continual pre-training (CPT) efforts. This paper introduces a novel, layered framework for generating high-quality synthetic data that circumvents such issues by creating a curated, pedagogical curriculum for the LLM. We provide powerful, direct evidence for the utility of our curriculum by showing that standard sequential models trained on our principled synthetic data significantly outperform ($+130\\%$ on recall@100 for SasRec) models trained on real data in downstream ranking tasks, demonstrating its superiority for learning generalizable user preference patterns. Building on this, we empirically demonstrate, for the first time, robust power-law scaling for an LLM that is continually pre-trained on our high-quality, recommendation-specific data. Our experiments reveal consistent and predictable perplexity reduction across multiple synthetic data modalities. These findings establish a foundational methodology for reliable scaling LLM capabilities in the recommendation domain, thereby shifting the research focus from mitigating data deficiencies to leveraging high-quality, structured information."
+      }
+    },
+    {
+      "citingPaper": {
+        "paperId": "6a86c63e722d100be337be5ac90948a4820eae65",
+        "externalIds": {
+          "ArXiv": "2602.06797",
+          "CorpusId": 285401812
+        },
+        "title": "Optimal Learning-Rate Schedules under Functional Scaling Laws: Power Decay and Warmup-Stable-Decay",
+        "venue": "",
+        "year": 2026,
+        "authors": [
+          {
+            "authorId": "2381875221",
+            "name": "Binghui Li"
+          },
+          {
+            "authorId": "2304359854",
+            "name": "Zilin Wang"
+          },
+          {
+            "authorId": "2382022474",
+            "name": "Fengling Chen"
+          },
+          {
+            "authorId": "2398579295",
+            "name": "Shiyang Zhao"
+          },
+          {
+            "authorId": "2054765579",
+            "name": "Rui Zheng"
+          },
+          {
+            "authorId": "2381943988",
+            "name": "Lei Wu"
+          }
+        ],
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2602.06797, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "abstract": "We study optimal learning-rate schedules (LRSs) under the functional scaling law (FSL) framework introduced in Li et al. (2025), which accurately models the loss dynamics of both linear regression and large language model (LLM) pre-training. Within FSL, loss dynamics are governed by two exponents: a source exponent $s>0$ controlling the rate of signal learning, and a capacity exponent $\\beta>1$ determining the rate of noise forgetting. Focusing on a fixed training horizon $N$, we derive the optimal LRSs and reveal a sharp phase transition. In the easy-task regime $s \\ge 1 - 1/\\beta$, the optimal schedule follows a power decay to zero, $\\eta^*(z) = \\eta_{\\mathrm{peak}}(1 - z/N)^{2\\beta - 1}$, where the peak learning rate scales as $\\eta_{\\mathrm{peak}} \\eqsim N^{-\\nu}$ for an explicit exponent $\\nu = \\nu(s,\\beta)$. In contrast, in the hard-task regime $s<1 - 1/\\beta$, the optimal LRS exhibits a warmup-stable-decay (WSD) (Hu et al. (2024)) structure: it maintains the largest admissible learning rate for most of training and decays only near the end, with the decay phase occupying a vanishing fraction of the horizon. We further analyze optimal shape-fixed schedules, where only the peak learning rate is tuned -- a strategy widely adopted in practiceand characterize their strengths and intrinsic limitations. This yields a principled evaluation of commonly used schedules such as cosine and linear decay. Finally, we apply the power-decay LRS to one-pass stochastic gradient descent (SGD) for kernel regression and show the last iterate attains the exact minimax-optimal rate, eliminating the logarithmic suboptimality present in prior analyses. Numerical experiments corroborate our theoretical predictions."
+      }
+    }
+  ]
+}
